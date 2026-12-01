@@ -4,7 +4,7 @@ library(rgbif)
 library(CoordinateCleaner)
 
 # Groups to build, each gets a folder in input/
-groups <- c("orchids")
+groups <- c("orchids", "amphibians", "reptiles", "birds", "mammals")
 
 # Group definitions, one row per taxon, a group can have several rows
 # Ranks are class, order, or family, resolution is the grid size in degrees
@@ -142,6 +142,7 @@ build_group <- function(group) {
   taxon_filter <- paste(sprintf("%s = '%s'",
                                 ifelse(definition$gbif_rank == "order", '"order"', definition$gbif_rank),
                                 definition$gbif_taxon), collapse = " OR ")
+ 
   sql <- sprintf(paste(
     "SELECT specieskey, species, ROUND(decimallatitude, %d) AS lat, ROUND(decimallongitude, %d) AS lon, COUNT(*) AS n",
     "FROM occurrence",
@@ -150,7 +151,7 @@ build_group <- function(group) {
     "AND decimallatitude IS NOT NULL",
     "AND decimallongitude IS NOT NULL",
     "AND hasgeospatialissues = FALSE",
-    "AND occurrencestatus = 'PRESENT'",
+    "AND occurrencestatus = 'DETECTED'",
     "AND basisofrecord NOT IN (%s)",
     "GROUP BY specieskey, species, lat, lon"
   ), digits, digits, kingdom, taxon_filter, paste0("'", excluded_basis, "'", collapse = ", "))

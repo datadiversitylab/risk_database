@@ -1,2 +1,7 @@
 "group","internal"
+"amphibians",FALSE
+"birds",FALSE
+"mammals",FALSE
+"orchids",FALSE
 "orchids_IUCNN",TRUE
+"reptiles",FALSE

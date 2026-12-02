@@ -1,0 +1,672 @@
+"species","predicted_status","confidence"
+"Acanthis carduelis","LC",1
+"Acanthis hornemanni","LC",1
+"Accipiter chionogaster","LC",1
+"Accipiter erythronemius","LC",1
+"Accipiter ventralis","LC",1
+"Acrocephalus baeticatus","LC",1
+"Acrocephalus palustris x scirpaceus","LC",1
+"Aegintha ruficauda","LC",0.84
+"Aegithalos sharpei","LC",0.71
+"Aerodramus amelis","LC",1
+"Aerodramus ceramensis","LC",1
+"Aerodramus germani","LC",1
+"Aerodramus ocistus","LC",0.99
+"Aerodramus orientalis","LC",1
+"Aerodramus papuensis","LC",1
+"Aerodramus sororum","LC",0.99
+"Aerodramus whiteheadi","LC",1
+"Aethopyga decorosa","LC",1
+"Aethopyga jefferyi","LC",1
+"Aethopyga tibolii","LC",1
+"Aidemosyne cantans","LC",1
+"Ailuroedus arfakianus","LC",0.99
+"Ailuroedus astigmaticus","LC",0.99
+"Ailuroedus geislerorum","LC",1
+"Ailuroedus jobiensis","LC",0.99
+"Ailuroedus maculosus","LC",1
+"Ailuroedus melanocephalus","LC",1
+"Ailuroedus stonii","LC",1
+"Alauda aroensis","LC",1
+"Alcippe davidi","LC",1
+"Alcippe fratercula","LC",1
+"Alcippe hueti","LC",1
+"Alisteranus cinctus","LC",1
+"Alopecoenas beccarii","LC",1
+"Amaurospiza aequatorialis","LC",0.99
+"Amaurospiza carrizalensis","LC",1
+"Amblyornis germanus","LC",1
+"Amphilais seebohmi","LC",1
+"Amytornis oweni","LC",1
+"Amytornis rowleyi","LC",1
+"Amytornis whitei","LC",1
+"Anarhynchus nivosus","LC",1
+"Anas acuta x Mareca sibilatrix","LC",1
+"Anas acuta x platyrhynchos","LC",1
+"Anas crecca carolinensis x crecca","LC",1
+"Anas crecca x Mareca strepera","LC",1
+"Anas crecca x Sibirionetta formosa","LC",0.99
+"Anas crecca x Spatula querquedula","LC",1
+"Anas diazi","LC",1
+"Anas kurochkini","LC",0.97
+"Anas platyrhynchos x crecca","LC",1
+"Anas rubripes x platyrhynchos","LC",1
+"Anchigyps voorhiesi","LC",0.96
+"Anser albifrons x Branta canadensis","LC",1
+"Anser albifrons x Branta leucopsis","LC",1
+"Anser albifrons x anser","LC",1
+"Anser albifrons x caerulescens","LC",0.99
+"Anser albifrons x erythropus","LC",1
+"Anser anser x Branta canadensis","LC",1
+"Anser anser x Branta leucopsis","LC",1
+"Anser anser x caerulescens","LC",1
+"Anser anser x indicus","LC",1
+"Anser caerulescens x canagicus","LC",1
+"Anser caerulescens x rossii","LC",1
+"Anser canagicus x Branta leucopsis","LC",1
+"Anser canagicus x anser","LC",1
+"Anser cygnoides x Branta canadensis","LC",1
+"Anser cygnoides x anser","LC",1
+"Anser cygnoides x indicus","LC",0.99
+"Anser erythropus x Branta leucopsis","LC",1
+"Anser fabalisserrirostris x anser","LC",1
+"Anser fabalisserrirostris x indicus","LC",0.96
+"Anser indicus x Branta canadensis","LC",1
+"Anser indicus x Branta leucopsis","LC",1
+"Anser indicus x caerulescens","LC",1
+"Anser indicus x canagicus","LC",0.99
+"Anser serrirostris","LC",1
+"Anthus australis","LC",1
+"Anthus longicaudatus","LC",1
+"Anthus pseudosimilis","LC",1
+"Anthus ruficollis","LC",1
+"Aphelocoma insularis","LC",1
+"Aphelocoma woodhouseii","LC",1
+"Aptenodytes ridgeni","LC",1
+"Apteribis glenos","LC",0.64
+"Apteryx maxima","LC",1
+"Aptornis otidiformis","LC",1
+"Aptornis proasciarostratus","LC",1
+"Apus cooki","LC",1
+"Apus leuconyx","LC",1
+"Apus salimalii","LC",1
+"Apus sladeniae","LC",1
+"Arachnothera everetti","LC",1
+"Arborophila diversa","LC",1
+"Archaeopteryx lithographica","LC",1
+"Archaeospheniscus lopdellorum","LC",1
+"Archaeospheniscus lowei","LC",1
+"Ardea cinerea x alba","LC",1
+"Ardea coromanda","LC",1
+"Argya huttoni","LC",1
+"Arizelocichla kakamegae","LC",1
+"Arizelocichla kikuyuensis","LC",0.99
+"Astur atricapillus","LC",1
+"Astur chilensis","LC",1
+"Australornis lovei","LC",1
+"Austrartamus melanops","LC",1
+"Aythya ferina x fuligula","LC",1
+"Aythya ferina x nyroca","LC",1
+"Aythya fuligula x collaris","LC",1
+"Aythya fuligula x marila","LC",1
+"Aythya nyroca x fuligula","LC",1
+"Basileuterus delattrii","LC",1
+"Bathmocercus cerviniventris","LC",1
+"Bathygnathus borealis","LC",0.97
+"Batrachostomus affinis","LC",1
+"Batrachostomus chaseni","LC",1
+"Borvocarbo tardatus","LC",0.99
+"Branta canadensis x Anser caerulescens","LC",1
+"Branta hutchinsii x leucopsis","LC",1
+"Branta leucopsis x Anser caerulescens","LC",1
+"Branta leucopsis x Anser rossii","LC",1
+"Branta leucopsis x bernicla","LC",1
+"Branta leucopsis x canadensis","LC",1
+"Branta leucopsis x ruficollis","LC",1
+"Buchanga leucophaea","LC",0.99
+"Buteo bannermani","LC",1
+"Buteogallus irpus","LC",1
+"Buteogallus meriodionalis","LC",1
+"Butorides atricapilla","LC",1
+"Butorides sundevalli","LC",1
+"Butorides virescens","LC",1
+"Cacomantis addendus","LC",1
+"Cacomantis blandus","LC",0.99
+"Cacomantis sepulcralis","LC",1
+"Cacomantis virescens","LC",0.99
+"Camaroptera brevicaudata","LC",1
+"Caprimulgus nigriscapularis","LC",1
+"Caprimulgus prigoginei","LC",0.98
+"Caprimulgus ritae","LC",1
+"Caracara creightoni","LC",1
+"Carpodacus davidianus","LC",1
+"Carpodacus grandis","LC",1
+"Cecropis badia","LC",1
+"Cecropis melanocrissus","LC",1
+"Cecropis rufula","LC",1
+"Celeus grammicus","LC",0.99
+"Centropus burchellii","LC",1
+"Cercomacra iterata","LC",0.99
+"Cercomacra mura","LC",0.99
+"Cercomacra raucisona","LC",0.99
+"Cercomacra sclateri","LC",1
+"Cercotrichas minor","LC",0.64
+"Certhia familiaris x brachydactyla","LC",1
+"Certhilauda benguelensis","LC",1
+"Certhilauda brevirostris","LC",1
+"Ceyx malaitae","LC",1
+"Changmaornis houi","LC",0.92
+"Charmosynopsis toxopei","LC",0.99
+"Chenorhamphus campbelli","LC",1
+"Chersomanes beesleyi","LC",1
+"Chionoides australiensis","LC",0.99
+"Chloris septentrionalis","LC",1
+"Chlorocichla prigoginei","LC",1
+"Chlorostilbon melanorhynchus","LC",0.99
+"Chlorura borneensis","LC",1
+"Chlorura intermedia","LC",1
+"Ciconia maltha","LC",1
+"Cinclosoma clarum","LC",1
+"Cinnyris hofmanni","LC",1
+"Circus macrourus x cyaneus","LC",1
+"Circus macrourus x pygargus","LC",1
+"Cisticola distinctus","LC",1
+"Cisticola lepe","LC",1
+"Cisticola restrictus","LC",1
+"Clanga pomarina x clanga","LC",1
+"Coereba mexicana","LC",1
+"Colibri cyanotus","LC",1
+"Colinus suilium","LC",1
+"Collocalia affinis","LC",1
+"Collocalia dodgei","LC",1
+"Collocalia isonota","LC",1
+"Collocalia marginata","LC",1
+"Collocalia natalis","LC",1
+"Collocalia neglecta","LC",1
+"Collocalia sumbawae","LC",1
+"Collocalia uropygialis","LC",1
+"Copsychus stricklandii","LC",1
+"Coracina ingens","LC",0.99
+"Corapipo altera","LC",1
+"Corvus celebensis","LC",1
+"Corvus cornix","LC",1
+"Corvus corone corone x cornix","LC",1
+"Corvus culminatus","LC",1
+"Corvus levaillantii","LC",1
+"Corvus minutus","LC",1
+"Corvus peregrinus","LC",0.99
+"Corvus philippinus","LC",1
+"Corvus pliocaenus","LC",1
+"Corvus pusillus","LC",1
+"Corvus samarensis","LC",1
+"Corvus sardus","LC",1
+"Corvus scapularis","LC",1
+"Corvus sierramadrensis","LC",1
+"Corvus sylvestris","LC",0.99
+"Corypha athi","LC",1
+"Corypha kabalii","LC",1
+"Corypha kidepoensis","LC",1
+"Corypha kurrae","LC",1
+"Corypha nigrescens","LC",1
+"Cossypha fasciiventris","LC",1
+"Cracticus hypoleucus","LC",1
+"Cracticus quoyi","LC",1
+"Craspedophora magnifica","LC",1
+"Crithagra whytii","LC",1
+"Crucirostra brachyrhynchos","LC",0.99
+"Crucirostra orientalis","LC",0.99
+"Curruca iberiae","LC",1
+"Cyanistes caeruleus x Parus major","LC",1
+"Cyanistes cyanus x caeruleus","LC",0.98
+"Cyanocorax luxuosus","LC",1
+"Cyanomitra veroxii","LC",1
+"Cyanoramphus saisseti","LC",1
+"Cyanoramphus subflavescens","LC",1
+"Cyclarhis flaviventris","LC",1
+"Cygnus cygnus x olor","LC",1
+"Cyornis pallipes","LC",1
+"Cypseloides storeri","LC",1
+"Dasornis abdoun","LC",0.99
+"Delichon urbicum x Hirundo rustica","LC",1
+"Delichon urbicum x Riparia riparia","LC",1
+"Dendrocitta sinensis","LC",1
+"Dendrocopos leucotos x major","LC",0.99
+"Diatropura progne","LC",1
+"Dicaeum aeruginosum","LC",1
+"Dicaeum dayakorum","LC",1
+"Dicaeum virescens","LC",1
+"Dunstanetta johnstoneorum","LC",1
+"Duntroonornis parvus","LC",1
+"Egretta dimorpha","LC",1
+"Elaenia chilensis","LC",1
+"Emberiza leucocephalos x citrinella","LC",1
+"Emberiza schoeniclus x citrinella","LC",1
+"Emberiza schoeniclus x rustica","LC",0.97
+"Emberiza vincenti","LC",1
+"Eremomela salvadorii","LC",1
+"Erythrogenys imberbis","LC",1
+"Erythropitta meeki","LC",1
+"Erythrura regia","LC",1
+"Estrilda nigriloris","LC",1
+"Estrilda ochrogaster","LC",1
+"Eudynamys melanorhynchus","LC",0.99
+"Eudyptes filholi","LC",1
+"Evgenavis nobilis","LC",0.95
+"Falcinellus striatus","LC",0.97
+"Falco oespertinus","LC",0.99
+"Falco rupicolus","LC",1
+"Ficedula hodgsonii","LC",1
+"Ficedula hypoleuca x albicollis","LC",1
+"Ficedula speculigera","LC",1
+"Flexomornis howei","LC",0.99
+"Forpus crassirostris","LC",0.99
+"Frederickena fulva","LC",0.99
+"Fregetta lineata","LC",1
+"Fumicollis hoffmani","LC",0.96
+"Galerida macrorhyncha","LC",1
+"Gallinago azovica","LC",0.97
+"Gavia immer x arctica","LC",0.97
+"Geothlypis velata","LC",1
+"Glaucidium californicum","LC",1
+"Glaucidium cobanense","LC",1
+"Glaucidium explorator","LC",1
+"Glaucidium hoskinsii","LC",1
+"Gobipteryx minuta","LC",0.95
+"Graculavus velox","LC",0.99
+"Grallaria alvarezi","LC",0.99
+"Grallaria ayacuchensis","LC",0.99
+"Grallaria cajamarcae","LC",0.99
+"Grallaria centralis","LC",0.99
+"Grallaria cochabambae","LC",1
+"Grallaria gravesi","LC",0.99
+"Grallaria obscura","LC",0.99
+"Grallaria occabambae","LC",1
+"Grallaria oneilli","LC",0.99
+"Grallaria saturata","LC",0.99
+"Grallaria sinaensis","LC",1
+"Grallaria spatiator","LC",1
+"Granatina ianthogaster","LC",0.99
+"Guyramemua affine","LC",1
+"Gymnogyps kofordi","LC",1
+"Haematopus bachmani","LC",1
+"Hakawai melvillei","LC",1
+"Harpagornis moorei","LC",1
+"Herpsilochmus frater","LC",1
+"Hesperornis regalis","LC",0.89
+"Heteryphantes nigricollis","LC",1
+"Hierococcyx tiganada","LC",1
+"Himantopus leucocephalus","LC",1
+"Himantopus melanurus","LC",1
+"Himantopus mexicanus","LC",1
+"Hirundo domicola","LC",1
+"Hodgsonius phoenicuroides","LC",1
+"Holbotia ponomarenkoi","LC",0.88
+"Hydropsalis forcipata","LC",1
+"Hylopezus paraensis","LC",0.99
+"Hylopezus whittakeri","LC",0.99
+"Hylophilus moxensis","LC",0.77
+"Hypargus monteiri","LC",1
+"Hyphantornis intermedius","LC",0.98
+"Hypocnemis implicata","LC",0.99
+"Hypocnemis ochraceiventris","LC",0.99
+"Hypogramma hypogrammicum","LC",1
+"Hypsipetes guimarasensis","LC",1
+"Hypsipetes mindorensis","LC",1
+"Ichthyaetus melanocephalus x Chroicocephalus ridibundus","LC",0.99
+"Ichthyaetus melanocephalus x Larus canus","LC",0.99
+"Indicator conirostris","LC",1
+"Iole cacharensis","LC",1
+"Iole crypta","LC",1
+"Jeholornis curvipes","LC",0.97
+"Jeholornis prima","LC",0.96
+"Jiuquanornis niui","LC",0.92
+"Kaiika maxwelli","LC",1
+"Kairuku grebneffi","LC",1
+"Kairuku waitaki","LC",1
+"Korora oliveri","LC",1
+"Kuiornis indicator","LC",1
+"Kuntur cardenasi","LC",0.63
+"Lagonosticta landanae","LC",1
+"Lamprocolius chloropterus","LC",1
+"Lamprocorax metallicus","LC",1
+"Laniarius major","LC",1
+"Laniarius willardi","LC",0.98
+"Lanius humeralis","LC",1
+"Lanius lahtora","LC",1
+"Larus argentatus x hyperboreus","LC",1
+"Larus argentatus x marinus","LC",1
+"Larus brachyrhynchus","LC",1
+"Larus cachinnans x argentatus","LC",1
+"Larus cachinnans x michahellis","LC",0.96
+"Larus canus x Chroicocephalus ridibundus","LC",0.99
+"Larus fuscus x argentatus","LC",1
+"Larus vegae","LC",1
+"Lepidocolaptes layardi","LC",0.99
+"Lepidothrix velutina","LC",1
+"Leucocarbo bransfieldensis","LC",1
+"Leucocarbo georgianus","LC",1
+"Leucocarbo melanogenis","LC",1
+"Leucocarbo nivalis","LC",1
+"Leucosticte sillemi","LC",0.99
+"Lewinia mirifica","LC",1
+"Limnofregata azygosternon","LC",0.97
+"Limnofregata hutchisoni","LC",0.97
+"Lithornis vulturinus","LC",1
+"Loborhamphus nobilis","LC",0.99
+"Lobotos oriolinus","LC",0.99
+"Locustella naevia x lanceolata","LC",0.99
+"Locustella timorensis","LC",1
+"Lonchura nigriceps","LC",1
+"Longipteryx chaoyangensis","LC",0.97
+"Lophodytes cucullatus x Mergellus albellus","LC",1
+"Lophorina niedda","LC",1
+"Loxia sinesciuris","LC",1
+"Lyrurus tetrix x Tetrao urogallus","LC",1
+"Machlolophus aplonotus","LC",1
+"Macropygia doreya","LC",1
+"Macropygia modiglianii","LC",1
+"Mancalla lucasi","LC",1
+"Mancalla vegrandis","LC",1
+"Manu antiquus","LC",1
+"Manucodia alter","LC",1
+"Manuherikia douglasi","LC",1
+"Manuherikia lacustrina","LC",1
+"Manuherikia minuta","LC",1
+"Mareca americana x penelope","LC",1
+"Mareca penelope x Anas acuta","LC",1
+"Mareca penelope x Anas platyrhynchos","LC",1
+"Mareca strepera x Anas platyrhynchos","LC",1
+"Marplesornis novaezealandiae","LC",1
+"Matuku otagoense","LC",1
+"Megapomatorhinus erythrogenys","LC",1
+"Megascops alagoensis","LC",1
+"Megascops centralis","LC",1
+"Megascops roraimae","LC",1
+"Melanerpes santacruzi","LC",1
+"Milvus milvus x migrans","LC",1
+"Miomancalla howardi","LC",1
+"Miotadorna sanctibathansi","LC",1
+"Mirafra pulpa","LC",1
+"Molothrus bonairensis","LC",1
+"Monticola bensoni","LC",1
+"Monticola cinclorhynchus","LC",1
+"Motacilla citreola x flava","LC",1
+"Motacilla flaoa","LC",1
+"Munia bichenovii","LC",1
+"Muriwaimanu tuatahi","LC",1
+"Muscicapa infuscata","LC",1
+"Muscicapa itombwensis","LC",0.99
+"Muscicapa sodhii","LC",0.99
+"Muscicapa toitoi","LC",1
+"Muscicapa williamsoni","LC",1
+"Muscicapella hodgsoni","LC",0.99
+"Mustelirallus colombianus","LC",1
+"Mycteria wetmorei","LC",0.99
+"Myiomela sumatrana","LC",0.99
+"Myrmotherula cinereiventris","LC",1
+"Myrmotherula garbei","LC",0.99
+"Myrmotherula omissa","LC",0.99
+"Myrmotherula paraensis","LC",0.99
+"Myzomela albigula","LC",1
+"Myzomela babarensis","LC",1
+"Myzomela irianawidodoae","LC",1
+"Myzomela wahe","LC",0.99
+"Neilus sansomae","LC",1
+"Nelepsittacus daphneleeae","LC",1
+"Nelepsittacus donmertoni","LC",1
+"Nelepsittacus minimus","LC",1
+"Neomorphus squamiger","LC",0.99
+"Neophron percnopteru","LC",0.99
+"Neostrepera versicolor","LC",1
+"Nesillas longicaudata","LC",1
+"Nesotriccus maranonicus","LC",0.99
+"Netta rufina x Aythya ferina","LC",1
+"Netta rufina x Aythya fuligula","LC",1
+"Nisaetus kelaarti","LC",1
+"Northiella narethae","LC",1
+"Nothura chacoensis","LC",1
+"Notochen bannockburnensis","LC",1
+"Numenius hudsonicus","LC",1
+"Nystalus obamai","LC",1
+"Nystalus striatipectus","LC",1
+"Oceanites gracilis","LC",1
+"Oceanites pincoyae","LC",1
+"Ocreatus addae","LC",1
+"Ocreatus peruanus","LC",0.99
+"Odontospiza griseicapilla","LC",1
+"Oenanthe dubia","LC",1
+"Oenanthe heuglini","LC",1
+"Oriolus celebensis","LC",0.99
+"Oriolus luteolus","LC",1
+"Ornimegalonyx oteroi","LC",0.97
+"Ortalis ruficeps","LC",0.99
+"Ortygospiza fuscocrissa","LC",1
+"Ortygospiza gabonensis","LC",1
+"Otus madagascariensis","LC",1
+"Pachycephala citreogaster","LC",1
+"Pachycephala graeffii","LC",1
+"Pachycephala johni","LC",1
+"Pachycephala occidentalis","LC",1
+"Pachycorioolithus jinyunensis","LC",0.99
+"Pachydyptes ponderosus","LC",1
+"Pachyglossa olivacea","LC",1
+"Pachyramphus salvini","LC",1
+"Palaeeudyptes antarcticus","LC",1
+"Palaeeudyptes marplesi","LC",1
+"Palaelodus aotearoa","LC",1
+"Palaeortyx volans","LC",0.99
+"Palaeotringa vagans","LC",0.99
+"Pampa excellens","LC",1
+"Pampa pampa","LC",1
+"Paradisea mirabilis","LC",0.99
+"Parapengornis eurycaudatus","LC",0.96
+"Paraptenodytes antarcticus","LC",1
+"Parmoptila ansorgei","LC",0.95
+"Parotia duivenbodei","LC",1
+"Parotia helenae","LC",1
+"Parus cinereus","LC",1
+"Passer montanus x domesticus","LC",1
+"Pelagornis stirtoni","LC",1
+"Pelecanoides miokuaka","LC",1
+"Pellorneum capistratoides","LC",1
+"Pellorneum poliogene","LC",0.99
+"Penelope bridgesi","LC",1
+"Penelopides samarensis","LC",1
+"Pentholaea collaris","LC",0.99
+"Perdix palaeoperdix","LC",1
+"Pericrocotus speciosus","LC",1
+"Pernis apioorus","LC",0.99
+"Pernis apivorus x ptilorhynchus","LC",1
+"Petralca austriaca","LC",0.99
+"Petronia albigularis","LC",0.92
+"Petronia saxorum","LC",0.99
+"Phaeothlypis semicervina","LC",0.98
+"Phalacrocorax nivalis","LC",1
+"Philemon novaeguineae","LC",1
+"Philemon yorki","LC",1
+"Phoeniculus granti","LC",1
+"Phoenicurus ochruros x phoenicurus","LC",1
+"Phyllastrephus alfredi","LC",1
+"Phylloscopus davisoni","LC",1
+"Phylloscopus makirensis","LC",1
+"Phylloscopus nigrorum","LC",1
+"Phylloscopus occisinensis","LC",1
+"Phylloscopus trochilus x collybita","LC",1
+"Pica bottanensis","LC",1
+"Pica serica","LC",1
+"Picoides dorsalis","LC",1
+"Pikaihao bartlei","LC",1
+"Piranga lutea","LC",1
+"Pitta abbotti","LC",1
+"Pitta forsteni","LC",0.99
+"Platydyptes amiesi","LC",1
+"Platydyptes novaezealandiae","LC",1
+"Podiceps caspicus","LC",1
+"Poecile cinctus x montanus","LC",0.95
+"Poecile montanus x Lophophanes cristatus","LC",1
+"Poecile palustris x Lophophanes cristatus","LC",1
+"Pogoniulus makawai","LC",1
+"Polioptila attenboroughi","LC",0.99
+"Polioptila clementsi","LC",0.99
+"Polioptila facilis","LC",0.99
+"Polioptila paraensis","LC",0.99
+"Poliospiza striolata","LC",1
+"Porphyrio indicus","LC",1
+"Porphyrio madagascariensis","LC",1
+"Porphyrio melanotus","LC",1
+"Porphyrio poliocephalus","LC",1
+"Porphyrio pulverulentus","LC",1
+"Prinia melanops","LC",0.99
+"Proapteryx micromeros","LC",1
+"Psilopogon chrysopsis","LC",0.99
+"Psittacara brevipes","LC",0.81
+"Psittacara strenuus","LC",1
+"Pterodroma imberi","LC",1
+"Pterodroma occulta","LC",1
+"Pteroglossus mariae","LC",1
+"Pteruthius annamensis","LC",1
+"Pteruthius intermedius","LC",1
+"Pteruthius ripleyi","LC",1
+"Ptilinopus bernsteinii","LC",1
+"Ptilinopus layardi","LC",1
+"Ptilopus flavovirescens","LC",1
+"Puffinus baroli","LC",1
+"Puffinus boydi","LC",1
+"Pycnonotus conradi","LC",1
+"Pygoscelis tyreei","LC",1
+"Pyrgita rupestris","LC",0.99
+"Pyrgita septentrionalis","LC",1
+"Pyriglena maura","LC",1
+"Pyriglena similis","LC",0.99
+"Pyrocephalus dubius","LC",0.97
+"Pyrocephalus obscurus","LC",1
+"Pyromelana flammiceps","LC",0.99
+"Pyrrhula uchidai","LC",1
+"Pytelia melba","LC",1
+"Rallus aequatorialis","LC",0.99
+"Ramphastosula aguirrei","LC",0.83
+"Ramphocelus icteronotus","LC",1
+"Ramphocinclus sanctaeluciae","LC",1
+"Regulus ignicapilla x regulus","LC",1
+"Remiz macronyx","LC",1
+"Rhipidura habibiei","LC",1
+"Rhipidura laguceria","LC",1
+"Rhizothera dulitensis","LC",1
+"Rupephaps taketake","LC",1
+"Saucerottia hoffmanni","LC",1
+"Saxicola maurus","LC",1
+"Saxicola rubicola","LC",1
+"Saxicola sibilla","LC",1
+"Saxicola stejnegeri","LC",1
+"Scepomycter rubehoensis","LC",1
+"Sclerurus obscurior","LC",1
+"Scolopax hutchensi","LC",1
+"Scytalopus androstictus","LC",0.98
+"Scytalopus frankeae","LC",0.99
+"Scytalopus intermedius","LC",0.99
+"Scytalopus krabbei","LC",0.99
+"Scytalopus whitneyi","LC",1
+"Sericornis maculatus","LC",1
+"Serinus pseudobarbatus","LC",0.99
+"Setopagis maculosa","LC",1
+"Setophaga aestiva","LC",1
+"Setophaga goldmani","LC",1
+"Silvicultrix spodionota","LC",1
+"Sitta saxatilis","LC",1
+"Somateria mollissima x spectabilis","LC",1
+"Sorella emini","LC",1
+"Spatula clypeata x Anas platyrhynchos","LC",1
+"Spatula discors x clypeata","LC",1
+"Spatula querquedula x clypeata","LC",0.99
+"Spermospiza haematina","LC",1
+"Sphecotheres flaviventris","LC",1
+"Sphecotheres maxillaris","LC",1
+"Sphecotheres stalkeri","LC",1
+"Spheniscus megaramphus","LC",0.83
+"Spheniscus urbinai","LC",0.93
+"Spinus citrinelloides","LC",1
+"Steganura paradisea","LC",0.96
+"Stemec suntokum","LC",1
+"Stiphrornis mabirae","LC",1
+"Strix mauritanica","LC",1
+"Strix sartorii","LC",1
+"Sturnella lilianae","LC",1
+"Sturnia blythii","LC",1
+"Sula brandi","LC",0.8
+"Sula brewsteri","LC",1
+"Sula figueroae","LC",0.8
+"Sylvietta philippae","LC",1
+"Symposiachrus bimaculatus","LC",1
+"Symposiachrus melanopterus","LC",1
+"Symposiachrus nigrotectus","LC",0.99
+"Syrigma sanctimartini","LC",1
+"Tachybaptus tricolor","LC",1
+"Tadorna tadorna x ferruginea","LC",1
+"Tanysiptera hydrocharis","LC",1
+"Tarsiger albocoeruleus","LC",1
+"Thalasseus acuflavidus","LC",1
+"Thalasseus albididorsalis","LC",1
+"Thambetochen chauliodous","LC",0.64
+"Thamnistes rufescens","LC",1
+"Thamnolaea coronata","LC",1
+"Thamnophilus cearensis","LC",1
+"Thomasococcyx philohippus","LC",1
+"Thraupis cyanoptera","LC",1
+"Threskiornis molucca","LC",1
+"Tinamus resonans","LC",0.99
+"Tityra leucura","LC",0.99
+"Tockus kempi","LC",1
+"Tockus ruahae","LC",1
+"Tockus rufirostris","LC",1
+"Todiramphus albicilla","LC",1
+"Todiramphus colonus","LC",1
+"Todiramphus sacer","LC",1
+"Todiramphus sordidus","LC",1
+"Todiramphus tristrami","LC",1
+"Trogon caligatus","LC",1
+"Trogon ramonianus","LC",0.99
+"Trogon strigilatus","LC",1
+"Turdus atrogularis x eunomusnaumanni","LC",0.99
+"Turdus bougainvillei","LC",1
+"Turdus daguae","LC",1
+"Turdus deningeri","LC",1
+"Turdus erythropleurus","LC",0.99
+"Turdus flavirostris","LC",1
+"Turdus heinrothi","LC",0.99
+"Turdus javanicus","LC",0.99
+"Turdus kulambangrae","LC",1
+"Turdus mindorensis","LC",1
+"Turdus murinus","LC",0.99
+"Turdus nigrorum","LC",1
+"Turdus papuensis","LC",1
+"Turdus pritzbueri","LC",1
+"Turdus ruficeps","LC",1
+"Turdus samoensis","LC",1
+"Turdus schlegelii","LC",1
+"Turdus thomassoni","LC",1
+"Turdus vanikorensis","LC",1
+"Turdus xanthopus","LC",1
+"Turnix worcesteri","LC",0.72
+"Tyto deroepstorffi","LC",1
+"Tyto furcata","LC",1
+"Tyto javanica","LC",1
+"Tyto prigoginei","LC",0.99
+"Tyto sororcula","LC",1
+"Upupa africana","LC",1
+"Urorhipis rufifrons","LC",1
+"Vireosylva chivi","LC",0.99
+"Waimanu manneringi","LC",1
+"Wilaru prideauxi","LC",0.99
+"Xanthomixis tenebrosa","LC",1
+"Xenoperdix obscuratus","LC",1
+"Xenops mexicanus","LC",1
+"Yumenornis huangi","LC",0.92
+"Yungipicus moluccensis","LC",1
+"Zimmerius flavidifrons","LC",0.99
+"Zimmerius minimus","LC",1
+"Zonaeginthus castanotis","LC",1
+"Zoothera imbricata","LC",1
+"Zoothera neilgherriensis","LC",1
+"Zosterops montanus","LC",1
+"Zosterops novae","LC",0.99
+"Zosterops salvadorii","LC",0.99

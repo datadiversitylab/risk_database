@@ -1,0 +1,672 @@
+"species","predicted_status","confidence"
+"Acanthis carduelis","LC",0.323131948709488
+"Acanthis hornemanni","LC",0.983541488647461
+"Accipiter chionogaster","LC",0.688545167446136
+"Accipiter erythronemius","LC",0.651614248752594
+"Accipiter ventralis","LC",0.921515882015228
+"Acrocephalus baeticatus","LC",0.954938352108002
+"Acrocephalus palustris x scirpaceus","LC",0.413940072059631
+"Aegintha ruficauda","VU",0.356519103050232
+"Aegithalos sharpei","LC",0.310726284980774
+"Aerodramus amelis","LC",0.898381471633911
+"Aerodramus ceramensis","LC",0.530048310756683
+"Aerodramus germani","LC",0.544545233249664
+"Aerodramus ocistus","LC",0.396125823259354
+"Aerodramus orientalis","NT",0.326356381177902
+"Aerodramus papuensis","NT",0.401357144117355
+"Aerodramus sororum","VU",0.314909011125565
+"Aerodramus whiteheadi","VU",0.29696998000145
+"Aethopyga decorosa","EN",0.234618484973907
+"Aethopyga jefferyi","LC",0.453895479440689
+"Aethopyga tibolii","NT",0.360477417707443
+"Aidemosyne cantans","LC",0.256766796112061
+"Ailuroedus arfakianus","LC",0.384248375892639
+"Ailuroedus astigmaticus","LC",0.428592562675476
+"Ailuroedus geislerorum","LC",0.700691282749176
+"Ailuroedus jobiensis","LC",0.249234586954117
+"Ailuroedus maculosus","LC",0.787757635116577
+"Ailuroedus melanocephalus","LC",0.543869912624359
+"Ailuroedus stonii","LC",0.897816836833954
+"Alauda aroensis","LC",0.280239552259445
+"Alcippe davidi","LC",0.938502073287964
+"Alcippe fratercula","LC",0.951592087745667
+"Alcippe hueti","LC",0.94538938999176
+"Alisteranus cinctus","VU",0.281127959489822
+"Alopecoenas beccarii","LC",0.913724303245544
+"Amaurospiza aequatorialis","LC",0.807217538356781
+"Amaurospiza carrizalensis","LC",0.284534335136414
+"Amblyornis germanus","LC",0.738487184047699
+"Amphilais seebohmi","VU",0.267015010118484
+"Amytornis oweni","LC",0.863335371017456
+"Amytornis rowleyi","LC",0.768450319766998
+"Amytornis whitei","LC",0.927893877029419
+"Anarhynchus nivosus","LC",0.851043939590454
+"Anas acuta x Mareca sibilatrix","VU",0.3006192445755
+"Anas acuta x platyrhynchos","LC",0.715420365333557
+"Anas crecca carolinensis x crecca","LC",0.652671873569489
+"Anas crecca x Mareca strepera","LC",0.264184415340424
+"Anas crecca x Sibirionetta formosa","LC",0.63686466217041
+"Anas crecca x Spatula querquedula","LC",0.669174253940582
+"Anas diazi","LC",0.842566907405853
+"Anas kurochkini","LC",0.729697465896606
+"Anas platyrhynchos x crecca","LC",0.64519476890564
+"Anas rubripes x platyrhynchos","LC",0.945577561855316
+"Anchigyps voorhiesi","LC",0.924628496170044
+"Anser albifrons x Branta canadensis","LC",0.76259857416153
+"Anser albifrons x Branta leucopsis","LC",0.694183588027954
+"Anser albifrons x anser","LC",0.742179691791534
+"Anser albifrons x caerulescens","LC",0.397350698709488
+"Anser albifrons x erythropus","LC",0.503731966018677
+"Anser anser x Branta canadensis","LC",0.971845626831055
+"Anser anser x Branta leucopsis","LC",0.79544073343277
+"Anser anser x caerulescens","LC",0.76756227016449
+"Anser anser x indicus","LC",0.81483381986618
+"Anser caerulescens x canagicus","LC",0.388576120138168
+"Anser caerulescens x rossii","LC",0.323196440935135
+"Anser canagicus x Branta leucopsis","LC",0.402599722146988
+"Anser canagicus x anser","LC",0.381944239139557
+"Anser cygnoides x Branta canadensis","LC",0.591576457023621
+"Anser cygnoides x anser","LC",0.540611505508423
+"Anser cygnoides x indicus","LC",0.393680661916733
+"Anser erythropus x Branta leucopsis","LC",0.852862298488617
+"Anser fabalisserrirostris x anser","LC",0.797281742095947
+"Anser fabalisserrirostris x indicus","LC",0.548347413539886
+"Anser indicus x Branta canadensis","LC",0.635940611362457
+"Anser indicus x Branta leucopsis","LC",0.67658144235611
+"Anser indicus x caerulescens","LC",0.733895063400269
+"Anser indicus x canagicus","LC",0.448430418968201
+"Anser serrirostris","LC",0.973838865756989
+"Anthus australis","LC",0.983688950538635
+"Anthus longicaudatus","LC",0.853569746017456
+"Anthus pseudosimilis","LC",0.737602472305298
+"Anthus ruficollis","LC",0.482146263122559
+"Aphelocoma insularis","CR",0.219229996204376
+"Aphelocoma woodhouseii","LC",0.954614698886871
+"Aptenodytes ridgeni","LC",0.395753413438797
+"Apteribis glenos","CR",0.225329831242561
+"Apteryx maxima","LC",0.603187501430511
+"Aptornis otidiformis","LC",0.301639586687088
+"Aptornis proasciarostratus","LC",0.540790796279907
+"Apus cooki","LC",0.898986876010895
+"Apus leuconyx","LC",0.927950084209442
+"Apus salimalii","LC",0.948570430278778
+"Apus sladeniae","LC",0.31606337428093
+"Arachnothera everetti","LC",0.852019548416138
+"Arborophila diversa","NT",0.290010958909988
+"Archaeopteryx lithographica","LC",0.453199923038483
+"Archaeospheniscus lopdellorum","LC",0.250250339508057
+"Archaeospheniscus lowei","LC",0.250250339508057
+"Ardea cinerea x alba","LC",0.729046583175659
+"Ardea coromanda","LC",0.970046401023865
+"Argya huttoni","LC",0.938062429428101
+"Arizelocichla kakamegae","LC",0.457275122404099
+"Arizelocichla kikuyuensis","LC",0.949569702148438
+"Astur atricapillus","LC",0.971006333827972
+"Astur chilensis","LC",0.908195436000824
+"Australornis lovei","LC",0.248174712061882
+"Austrartamus melanops","LC",0.307044863700867
+"Aythya ferina x fuligula","LC",0.561407923698425
+"Aythya ferina x nyroca","LC",0.407792657613754
+"Aythya fuligula x collaris","LC",0.803608775138855
+"Aythya fuligula x marila","LC",0.899787962436676
+"Aythya nyroca x fuligula","LC",0.536547720432281
+"Basileuterus delattrii","LC",0.972845017910004
+"Bathmocercus cerviniventris","LC",0.684245586395264
+"Bathygnathus borealis","LC",0.635990917682648
+"Batrachostomus affinis","LC",0.700863897800446
+"Batrachostomus chaseni","NT",0.399932771921158
+"Borvocarbo tardatus","LC",0.367613404989243
+"Branta canadensis x Anser caerulescens","LC",0.605220854282379
+"Branta hutchinsii x leucopsis","LC",0.605229198932648
+"Branta leucopsis x Anser caerulescens","LC",0.70545220375061
+"Branta leucopsis x Anser rossii","LC",0.333597362041473
+"Branta leucopsis x bernicla","LC",0.623576879501343
+"Branta leucopsis x canadensis","LC",0.942368268966675
+"Branta leucopsis x ruficollis","LC",0.531902372837067
+"Buchanga leucophaea","NT",0.343090504407883
+"Buteo bannermani","LC",0.445433467626572
+"Buteogallus irpus","VU",0.296049237251282
+"Buteogallus meriodionalis","VU",0.367441445589066
+"Butorides atricapilla","LC",0.971707820892334
+"Butorides sundevalli","LC",0.568927824497223
+"Butorides virescens","LC",0.955750107765198
+"Cacomantis addendus","LC",0.806357562541962
+"Cacomantis blandus","NT",0.483435332775116
+"Cacomantis sepulcralis","LC",0.922524034976959
+"Cacomantis virescens","LC",0.76846319437027
+"Camaroptera brevicaudata","LC",0.984290897846222
+"Caprimulgus nigriscapularis","LC",0.730021893978119
+"Caprimulgus prigoginei","NT",0.367271512746811
+"Caprimulgus ritae","LC",0.676513433456421
+"Caracara creightoni","VU",0.250243991613388
+"Carpodacus davidianus","LC",0.966820299625397
+"Carpodacus grandis","LC",0.925046861171722
+"Cecropis badia","LC",0.796091556549072
+"Cecropis melanocrissus","LC",0.98654180765152
+"Cecropis rufula","LC",0.974779188632965
+"Celeus grammicus","LC",0.823270320892334
+"Centropus burchellii","LC",0.961469054222107
+"Cercomacra iterata","LC",0.485095888376236
+"Cercomacra mura","LC",0.347862362861633
+"Cercomacra raucisona","VU",0.248730316758156
+"Cercomacra sclateri","LC",0.475590020418167
+"Cercotrichas minor","VU",0.356006622314453
+"Certhia familiaris x brachydactyla","LC",0.657192528247833
+"Certhilauda benguelensis","LC",0.912894487380981
+"Certhilauda brevirostris","LC",0.682410955429077
+"Ceyx malaitae","NT",0.485222160816193
+"Changmaornis houi","LC",0.911988019943237
+"Charmosynopsis toxopei","NT",0.305761843919754
+"Chenorhamphus campbelli","LC",0.470138281583786
+"Chersomanes beesleyi","LC",0.458790183067322
+"Chionoides australiensis","LC",0.539170384407043
+"Chloris septentrionalis","LC",0.318116784095764
+"Chlorocichla prigoginei","EN",0.269992798566818
+"Chlorostilbon melanorhynchus","LC",0.95780885219574
+"Chlorura borneensis","EN",0.232883989810944
+"Chlorura intermedia","CR",0.22767585515976
+"Ciconia maltha","LC",0.260112732648849
+"Cinclosoma clarum","LC",0.947161316871643
+"Cinnyris hofmanni","LC",0.285842388868332
+"Circus macrourus x cyaneus","LC",0.918065428733826
+"Circus macrourus x pygargus","LC",0.953247010707855
+"Cisticola distinctus","LC",0.828593134880066
+"Cisticola lepe","LC",0.516220152378082
+"Cisticola restrictus","LC",0.496986091136932
+"Clanga pomarina x clanga","LC",0.720909833908081
+"Coereba mexicana","VU",0.328563719987869
+"Colibri cyanotus","LC",0.989695131778717
+"Colinus suilium","LC",0.281501650810242
+"Collocalia affinis","LC",0.946586549282074
+"Collocalia dodgei","NT",0.409712612628937
+"Collocalia isonota","LC",0.840453386306763
+"Collocalia marginata","LC",0.942513108253479
+"Collocalia natalis","LC",0.270826458930969
+"Collocalia neglecta","LC",0.911435306072235
+"Collocalia sumbawae","LC",0.804807126522064
+"Collocalia uropygialis","LC",0.837303102016449
+"Copsychus stricklandii","LC",0.75638335943222
+"Coracina ingens","NT",0.449563413858414
+"Corapipo altera","LC",0.925491154193878
+"Corvus celebensis","LC",0.859759271144867
+"Corvus cornix","LC",0.98829847574234
+"Corvus corone corone x cornix","LC",0.831374526023865
+"Corvus culminatus","LC",0.741992235183716
+"Corvus levaillantii","LC",0.766571819782257
+"Corvus minutus","LC",0.484421730041504
+"Corvus peregrinus","LC",0.267423510551453
+"Corvus philippinus","LC",0.958551466464996
+"Corvus pliocaenus","VU",0.318052172660828
+"Corvus pusillus","LC",0.528020083904266
+"Corvus samarensis","LC",0.48387935757637
+"Corvus sardus","LC",0.369804352521896
+"Corvus scapularis","LC",0.25208106637001
+"Corvus sierramadrensis","LC",0.461616218090057
+"Corvus sylvestris","LC",0.267423510551453
+"Corypha athi","LC",0.945493519306183
+"Corypha kabalii","LC",0.483275145292282
+"Corypha kidepoensis","LC",0.740666151046753
+"Corypha kurrae","LC",0.487717866897583
+"Corypha nigrescens","LC",0.469308257102966
+"Cossypha fasciiventris","LC",0.235688537359238
+"Cracticus hypoleucus","LC",0.472370177507401
+"Cracticus quoyi","LC",0.814529478549957
+"Craspedophora magnifica","LC",0.320064574480057
+"Crithagra whytii","LC",0.826308488845825
+"Crucirostra brachyrhynchos","LC",0.267423510551453
+"Crucirostra orientalis","LC",0.348236501216888
+"Curruca iberiae","LC",0.959105849266052
+"Cyanistes caeruleus x Parus major","LC",0.808787405490875
+"Cyanistes cyanus x caeruleus","LC",0.764114439487457
+"Cyanocorax luxuosus","LC",0.75337678194046
+"Cyanomitra veroxii","LC",0.878405451774597
+"Cyanoramphus saisseti","LC",0.430784732103348
+"Cyanoramphus subflavescens","VU",0.340314418077469
+"Cyclarhis flaviventris","CR",0.221701920032501
+"Cygnus cygnus x olor","LC",0.747680425643921
+"Cyornis pallipes","LC",0.386539578437805
+"Cypseloides storeri","LC",0.556355357170105
+"Dasornis abdoun","LC",0.292413681745529
+"Delichon urbicum x Hirundo rustica","LC",0.844164729118347
+"Delichon urbicum x Riparia riparia","LC",0.454114079475403
+"Dendrocitta sinensis","LC",0.274789303541183
+"Dendrocopos leucotos x major","LC",0.624302685260773
+"Diatropura progne","LC",0.311481088399887
+"Dicaeum aeruginosum","VU",0.336396634578705
+"Dicaeum dayakorum","NT",0.363809883594513
+"Dicaeum virescens","LC",0.421838253736496
+"Dunstanetta johnstoneorum","LC",0.540790796279907
+"Duntroonornis parvus","LC",0.250250339508057
+"Egretta dimorpha","LC",0.754190981388092
+"Elaenia chilensis","LC",0.826743483543396
+"Emberiza leucocephalos x citrinella","LC",0.574081182479858
+"Emberiza schoeniclus x citrinella","LC",0.38730201125145
+"Emberiza schoeniclus x rustica","LC",0.716579914093018
+"Emberiza vincenti","LC",0.267423182725906
+"Eremomela salvadorii","LC",0.307054042816162
+"Erythrogenys imberbis","LC",0.761843264102936
+"Erythropitta meeki","LC",0.556320130825043
+"Erythrura regia","LC",0.337276488542557
+"Estrilda nigriloris","LC",0.454243957996368
+"Estrilda ochrogaster","LC",0.453984647989273
+"Eudynamys melanorhynchus","LC",0.688120901584625
+"Eudyptes filholi","LC",0.557562947273254
+"Evgenavis nobilis","LC",0.94740241765976
+"Falcinellus striatus","LC",0.567371308803558
+"Falco oespertinus","LC",0.611386120319366
+"Falco rupicolus","LC",0.973983585834503
+"Ficedula hodgsonii","LC",0.894678294658661
+"Ficedula hypoleuca x albicollis","LC",0.830734491348267
+"Ficedula speculigera","LC",0.714770793914795
+"Flexomornis howei","LC",0.413314789533615
+"Forpus crassirostris","LC",0.976224839687347
+"Frederickena fulva","LC",0.911752879619598
+"Fregetta lineata","VU",0.302799254655838
+"Fumicollis hoffmani","LC",0.833712637424469
+"Galerida macrorhyncha","LC",0.865582704544067
+"Gallinago azovica","LC",0.729697465896606
+"Gavia immer x arctica","LC",0.316144943237305
+"Geothlypis velata","LC",0.959952771663666
+"Glaucidium californicum","LC",0.684677958488464
+"Glaucidium cobanense","LC",0.430168449878693
+"Glaucidium explorator","VU",0.282705336809158
+"Glaucidium hoskinsii","LC",0.639784872531891
+"Gobipteryx minuta","LC",0.972900450229645
+"Graculavus velox","LC",0.362757086753845
+"Grallaria alvarezi","LC",0.368915915489197
+"Grallaria ayacuchensis","LC",0.605842530727386
+"Grallaria cajamarcae","LC",0.621959865093231
+"Grallaria centralis","LC",0.747492611408234
+"Grallaria cochabambae","LC",0.533454835414886
+"Grallaria gravesi","LC",0.766884684562683
+"Grallaria obscura","LC",0.690205752849579
+"Grallaria occabambae","LC",0.837012529373169
+"Grallaria oneilli","LC",0.635330021381378
+"Grallaria saturata","LC",0.980163753032684
+"Grallaria sinaensis","LC",0.309915661811829
+"Grallaria spatiator","NT",0.255353957414627
+"Granatina ianthogaster","CR",0.221113264560699
+"Guyramemua affine","LC",0.864682376384735
+"Gymnogyps kofordi","VU",0.278961151838303
+"Haematopus bachmani","LC",0.864737927913666
+"Hakawai melvillei","LC",0.320656269788742
+"Harpagornis moorei","LC",0.268591374158859
+"Herpsilochmus frater","LC",0.914973020553589
+"Hesperornis regalis","LC",0.913299024105072
+"Heteryphantes nigricollis","LC",0.310051083564758
+"Hierococcyx tiganada","LC",0.571639776229858
+"Himantopus leucocephalus","LC",0.979880690574646
+"Himantopus melanurus","LC",0.79997330904007
+"Himantopus mexicanus","LC",0.967842102050781
+"Hirundo domicola","LC",0.926744699478149
+"Hodgsonius phoenicuroides","LC",0.565319061279297
+"Holbotia ponomarenkoi","LC",0.965525269508362
+"Hydropsalis forcipata","LC",0.807858347892761
+"Hylopezus paraensis","LC",0.694964826107025
+"Hylopezus whittakeri","LC",0.818137347698212
+"Hylophilus moxensis","VU",0.263674318790436
+"Hypargus monteiri","LC",0.349779695272446
+"Hyphantornis intermedius","VU",0.244483932852745
+"Hypocnemis implicata","LC",0.430510073900223
+"Hypocnemis ochraceiventris","LC",0.299732208251953
+"Hypogramma hypogrammicum","LC",0.858228445053101
+"Hypsipetes guimarasensis","LC",0.550254881381989
+"Hypsipetes mindorensis","LC",0.5335932970047
+"Ichthyaetus melanocephalus x Chroicocephalus ridibundus","LC",0.643101632595062
+"Ichthyaetus melanocephalus x Larus canus","LC",0.250064879655838
+"Indicator conirostris","LC",0.717647850513458
+"Iole cacharensis","LC",0.782028794288635
+"Iole crypta","LC",0.863279104232788
+"Jeholornis curvipes","LC",0.874196708202362
+"Jeholornis prima","LC",0.886337339878082
+"Jiuquanornis niui","LC",0.911988019943237
+"Kaiika maxwelli","LC",0.241791248321533
+"Kairuku grebneffi","VU",0.25337016582489
+"Kairuku waitaki","LC",0.247137114405632
+"Korora oliveri","LC",0.257745295763016
+"Kuiornis indicator","LC",0.540790796279907
+"Kuntur cardenasi","VU",0.279671221971512
+"Lagonosticta landanae","LC",0.508132040500641
+"Lamprocolius chloropterus","LC",0.245626464486122
+"Lamprocorax metallicus","LC",0.329307436943054
+"Laniarius major","LC",0.986549437046051
+"Laniarius willardi","LC",0.513508975505829
+"Lanius humeralis","LC",0.986558854579926
+"Lanius lahtora","LC",0.940208375453949
+"Larus argentatus x hyperboreus","LC",0.498344391584396
+"Larus argentatus x marinus","LC",0.56164276599884
+"Larus brachyrhynchus","LC",0.797108471393585
+"Larus cachinnans x argentatus","LC",0.713221907615662
+"Larus cachinnans x michahellis","VU",0.284041851758957
+"Larus canus x Chroicocephalus ridibundus","LC",0.620223045349121
+"Larus fuscus x argentatus","LC",0.503356873989105
+"Larus vegae","LC",0.966201186180115
+"Lepidocolaptes layardi","VU",0.357896506786346
+"Lepidothrix velutina","LC",0.915199995040894
+"Leucocarbo bransfieldensis","LC",0.625966012477875
+"Leucocarbo georgianus","LC",0.303750544786453
+"Leucocarbo melanogenis","EN",0.265649825334549
+"Leucocarbo nivalis","VU",0.243595108389854
+"Leucosticte sillemi","LC",0.965543746948242
+"Lewinia mirifica","EN",0.223349869251251
+"Limnofregata azygosternon","LC",0.769099473953247
+"Limnofregata hutchisoni","LC",0.732233643531799
+"Lithornis vulturinus","VU",0.281182736158371
+"Loborhamphus nobilis","NT",0.366672396659851
+"Lobotos oriolinus","LC",0.342521697282791
+"Locustella naevia x lanceolata","LC",0.737628400325775
+"Locustella timorensis","VU",0.254674315452576
+"Lonchura nigriceps","LC",0.435267329216003
+"Longipteryx chaoyangensis","LC",0.913327991962433
+"Lophodytes cucullatus x Mergellus albellus","LC",0.352025747299194
+"Lophorina niedda","LC",0.341561824083328
+"Loxia sinesciuris","LC",0.85172975063324
+"Lyrurus tetrix x Tetrao urogallus","LC",0.868369519710541
+"Machlolophus aplonotus","LC",0.920377016067505
+"Macropygia doreya","LC",0.930457353591919
+"Macropygia modiglianii","NT",0.507010519504547
+"Mancalla lucasi","EN",0.225845962762833
+"Mancalla vegrandis","LC",0.227776199579239
+"Manu antiquus","LC",0.250250339508057
+"Manucodia alter","LC",0.489495307207108
+"Manuherikia douglasi","LC",0.320656269788742
+"Manuherikia lacustrina","LC",0.320656269788742
+"Manuherikia minuta","LC",0.320656269788742
+"Mareca americana x penelope","LC",0.536720514297485
+"Mareca penelope x Anas acuta","LC",0.470175623893738
+"Mareca penelope x Anas platyrhynchos","LC",0.741101622581482
+"Mareca strepera x Anas platyrhynchos","LC",0.694336771965027
+"Marplesornis novaezealandiae","LC",0.395753413438797
+"Matuku otagoense","LC",0.540790796279907
+"Megapomatorhinus erythrogenys","LC",0.350532412528992
+"Megascops alagoensis","CR",0.221288666129112
+"Megascops centralis","LC",0.699567019939423
+"Megascops roraimae","LC",0.901173770427704
+"Melanerpes santacruzi","LC",0.77909928560257
+"Milvus milvus x migrans","LC",0.807988584041595
+"Miomancalla howardi","LC",0.224177643656731
+"Miotadorna sanctibathansi","LC",0.320656269788742
+"Mirafra pulpa","LC",0.75243353843689
+"Molothrus bonairensis","NT",0.263748705387115
+"Monticola bensoni","EN",0.228570893406868
+"Monticola cinclorhynchus","LC",0.904543161392212
+"Motacilla citreola x flava","LC",0.718230366706848
+"Motacilla flaoa","LC",0.846619367599487
+"Munia bichenovii","LC",0.444155544042587
+"Muriwaimanu tuatahi","LC",0.356168448925018
+"Muscicapa infuscata","LC",0.731605589389801
+"Muscicapa itombwensis","NT",0.365165680646896
+"Muscicapa sodhii","LC",0.536162436008453
+"Muscicapa toitoi","VU",0.272361785173416
+"Muscicapa williamsoni","LC",0.366004526615143
+"Muscicapella hodgsoni","NT",0.433989107608795
+"Mustelirallus colombianus","VU",0.362485647201538
+"Mycteria wetmorei","LC",0.364803284406662
+"Myiomela sumatrana","NT",0.279325038194656
+"Myrmotherula cinereiventris","LC",0.735144793987274
+"Myrmotherula garbei","LC",0.669025182723999
+"Myrmotherula omissa","LC",0.378088682889938
+"Myrmotherula paraensis","LC",0.319346904754639
+"Myzomela albigula","LC",0.424099087715149
+"Myzomela babarensis","NT",0.307788848876953
+"Myzomela irianawidodoae","LC",0.282601922750473
+"Myzomela wahe","NT",0.42203027009964
+"Neilus sansomae","LC",0.320656269788742
+"Nelepsittacus daphneleeae","LC",0.540790796279907
+"Nelepsittacus donmertoni","LC",0.320656269788742
+"Nelepsittacus minimus","LC",0.320656269788742
+"Neomorphus squamiger","LC",0.418402254581451
+"Neophron percnopteru","LC",0.583831012248993
+"Neostrepera versicolor","VU",0.281986355781555
+"Nesillas longicaudata","LC",0.294598013162613
+"Nesotriccus maranonicus","LC",0.89137476682663
+"Netta rufina x Aythya ferina","LC",0.525161683559418
+"Netta rufina x Aythya fuligula","LC",0.466843008995056
+"Nisaetus kelaarti","LC",0.924390614032745
+"Northiella narethae","LC",0.82537317276001
+"Nothura chacoensis","VU",0.266164809465408
+"Notochen bannockburnensis","LC",0.374563783407211
+"Numenius hudsonicus","LC",0.917730093002319
+"Nystalus obamai","LC",0.966156601905823
+"Nystalus striatipectus","LC",0.775914669036865
+"Oceanites gracilis","LC",0.614550650119781
+"Oceanites pincoyae","VU",0.282173275947571
+"Ocreatus addae","LC",0.940556943416595
+"Ocreatus peruanus","LC",0.959457218647003
+"Odontospiza griseicapilla","LC",0.848899781703949
+"Oenanthe dubia","LC",0.626248300075531
+"Oenanthe heuglini","LC",0.894528567790985
+"Oriolus celebensis","NT",0.236852154135704
+"Oriolus luteolus","LC",0.344719290733337
+"Ornimegalonyx oteroi","EN",0.223876908421516
+"Ortalis ruficeps","LC",0.691674053668976
+"Ortygospiza fuscocrissa","LC",0.600402057170868
+"Ortygospiza gabonensis","VU",0.315738797187805
+"Otus madagascariensis","LC",0.316656082868576
+"Pachycephala citreogaster","LC",0.701132893562317
+"Pachycephala graeffii","LC",0.833234310150146
+"Pachycephala johni","LC",0.418241053819656
+"Pachycephala occidentalis","LC",0.72360223531723
+"Pachycorioolithus jinyunensis","LC",0.816673338413239
+"Pachydyptes ponderosus","VU",0.303513020277023
+"Pachyglossa olivacea","LC",0.857106387615204
+"Pachyramphus salvini","LC",0.883072435855865
+"Palaeeudyptes antarcticus","VU",0.310339093208313
+"Palaeeudyptes marplesi","LC",0.31164887547493
+"Palaelodus aotearoa","LC",0.540790796279907
+"Palaeortyx volans","VU",0.281234234571457
+"Palaeotringa vagans","LC",0.411790043115616
+"Pampa excellens","LC",0.399907290935516
+"Pampa pampa","LC",0.523463070392609
+"Paradisea mirabilis","NT",0.331079393625259
+"Parapengornis eurycaudatus","LC",0.8826544880867
+"Paraptenodytes antarcticus","VU",0.300025463104248
+"Parmoptila ansorgei","LC",0.283702731132507
+"Parotia duivenbodei","LC",0.569431066513062
+"Parotia helenae","LC",0.812830448150635
+"Parus cinereus","LC",0.948723435401917
+"Passer montanus x domesticus","LC",0.88265997171402
+"Pelagornis stirtoni","LC",0.395753413438797
+"Pelecanoides miokuaka","LC",0.374563783407211
+"Pellorneum capistratoides","LC",0.902432799339294
+"Pellorneum poliogene","LC",0.39054137468338
+"Penelope bridgesi","LC",0.886497557163239
+"Penelopides samarensis","LC",0.585700154304504
+"Pentholaea collaris","NT",0.300386399030685
+"Perdix palaeoperdix","VU",0.369625449180603
+"Pericrocotus speciosus","LC",0.946045100688934
+"Pernis apioorus","LC",0.611386120319366
+"Pernis apivorus x ptilorhynchus","LC",0.345958739519119
+"Petralca austriaca","LC",0.36786687374115
+"Petronia albigularis","LC",0.224099934101105
+"Petronia saxorum","LC",0.268061131238937
+"Phaeothlypis semicervina","LC",0.345736056566238
+"Phalacrocorax nivalis","LC",0.32678809762001
+"Philemon novaeguineae","LC",0.754933178424835
+"Philemon yorki","LC",0.947425246238708
+"Phoeniculus granti","LC",0.651111662387848
+"Phoenicurus ochruros x phoenicurus","LC",0.683246314525604
+"Phyllastrephus alfredi","LC",0.384042382240295
+"Phylloscopus davisoni","LC",0.707079708576202
+"Phylloscopus makirensis","LC",0.624832391738892
+"Phylloscopus nigrorum","LC",0.872779846191406
+"Phylloscopus occisinensis","LC",0.817336440086365
+"Phylloscopus trochilus x collybita","LC",0.796587467193604
+"Pica bottanensis","LC",0.962944209575653
+"Pica serica","LC",0.958266615867615
+"Picoides dorsalis","LC",0.96867311000824
+"Pikaihao bartlei","LC",0.540790796279907
+"Piranga lutea","LC",0.860077083110809
+"Pitta abbotti","NT",0.488372713327408
+"Pitta forsteni","NT",0.375088036060333
+"Platydyptes amiesi","LC",0.257745295763016
+"Platydyptes novaezealandiae","LC",0.250250339508057
+"Podiceps caspicus","NT",0.244029849767685
+"Poecile cinctus x montanus","LC",0.766478896141052
+"Poecile montanus x Lophophanes cristatus","LC",0.603752076625824
+"Poecile palustris x Lophophanes cristatus","LC",0.388404548168182
+"Pogoniulus makawai","LC",0.259987443685532
+"Polioptila attenboroughi","LC",0.349111050367355
+"Polioptila clementsi","NT",0.355232357978821
+"Polioptila facilis","LC",0.415443301200867
+"Polioptila paraensis","LC",0.379912108182907
+"Poliospiza striolata","NT",0.248182281851768
+"Porphyrio indicus","LC",0.56983083486557
+"Porphyrio madagascariensis","LC",0.942405760288239
+"Porphyrio melanotus","LC",0.982625484466553
+"Porphyrio poliocephalus","LC",0.937911927700043
+"Porphyrio pulverulentus","LC",0.64449667930603
+"Prinia melanops","LC",0.59496408700943
+"Proapteryx micromeros","LC",0.540790796279907
+"Psilopogon chrysopsis","NT",0.371103882789612
+"Psittacara brevipes","LC",0.247721195220947
+"Psittacara strenuus","LC",0.876403987407684
+"Pterodroma imberi","VU",0.226904451847076
+"Pterodroma occulta","LC",0.524599850177765
+"Pteroglossus mariae","LC",0.81912237405777
+"Pteruthius annamensis","LC",0.446580082178116
+"Pteruthius intermedius","LC",0.925559282302856
+"Pteruthius ripleyi","LC",0.582444071769714
+"Ptilinopus bernsteinii","NT",0.428883671760559
+"Ptilinopus layardi","LC",0.527748048305511
+"Ptilopus flavovirescens","LC",0.408146291971207
+"Puffinus baroli","LC",0.623390972614288
+"Puffinus boydi","LC",0.541583955287933
+"Pycnonotus conradi","LC",0.982620298862457
+"Pygoscelis tyreei","LC",0.395753413438797
+"Pyrgita rupestris","LC",0.268061131238937
+"Pyrgita septentrionalis","LC",0.318116784095764
+"Pyriglena maura","LC",0.96302855014801
+"Pyriglena similis","LC",0.776893675327301
+"Pyrocephalus dubius","VU",0.235222354531288
+"Pyrocephalus obscurus","LC",0.839508235454559
+"Pyromelana flammiceps","LC",0.257860213518143
+"Pyrrhula uchidai","LC",0.433881163597107
+"Pytelia melba","LC",0.314695805311203
+"Rallus aequatorialis","LC",0.867667436599731
+"Ramphastosula aguirrei","LC",0.252815753221512
+"Ramphocelus icteronotus","LC",0.870911359786987
+"Ramphocinclus sanctaeluciae","NT",0.235296294093132
+"Regulus ignicapilla x regulus","LC",0.641051352024078
+"Remiz macronyx","LC",0.814211428165436
+"Rhipidura habibiei","NT",0.335866749286652
+"Rhipidura laguceria","NT",0.307788848876953
+"Rhizothera dulitensis","LC",0.598198890686035
+"Rupephaps taketake","LC",0.540790796279907
+"Saucerottia hoffmanni","LC",0.781794726848602
+"Saxicola maurus","LC",0.961722791194916
+"Saxicola rubicola","LC",0.990341663360596
+"Saxicola sibilla","LC",0.614509522914886
+"Saxicola stejnegeri","LC",0.970389783382416
+"Scepomycter rubehoensis","LC",0.401680022478104
+"Sclerurus obscurior","LC",0.945711731910706
+"Scolopax hutchensi","VU",0.285131961107254
+"Scytalopus androstictus","LC",0.75331574678421
+"Scytalopus frankeae","LC",0.831375300884247
+"Scytalopus intermedius","LC",0.739606261253357
+"Scytalopus krabbei","LC",0.516791343688965
+"Scytalopus whitneyi","LC",0.545859396457672
+"Sericornis maculatus","LC",0.945594251155853
+"Serinus pseudobarbatus","CR",0.230071887373924
+"Setopagis maculosa","NT",0.259290844202042
+"Setophaga aestiva","LC",0.969215929508209
+"Setophaga goldmani","EN",0.247379794716835
+"Silvicultrix spodionota","LC",0.677570581436157
+"Sitta saxatilis","LC",0.497279167175293
+"Somateria mollissima x spectabilis","LC",0.24931526184082
+"Sorella emini","LC",0.349779695272446
+"Spatula clypeata x Anas platyrhynchos","LC",0.66182416677475
+"Spatula discors x clypeata","LC",0.433655083179474
+"Spatula querquedula x clypeata","LC",0.556288659572601
+"Spermospiza haematina","LC",0.284338414669037
+"Sphecotheres flaviventris","LC",0.357929587364197
+"Sphecotheres maxillaris","LC",0.333936274051666
+"Sphecotheres stalkeri","LC",0.348789572715759
+"Spheniscus megaramphus","LC",0.252815753221512
+"Spheniscus urbinai","LC",0.21994012594223
+"Spinus citrinelloides","CR",0.220498353242874
+"Steganura paradisea","NT",0.330969393253326
+"Stemec suntokum","VU",0.268616169691086
+"Stiphrornis mabirae","LC",0.879129588603973
+"Strix mauritanica","LC",0.703742146492004
+"Strix sartorii","LC",0.561966836452484
+"Sturnella lilianae","LC",0.916361570358276
+"Sturnia blythii","LC",0.939948499202728
+"Sula brandi","LC",0.26467952132225
+"Sula brewsteri","LC",0.797183215618134
+"Sula figueroae","LC",0.26467952132225
+"Sylvietta philippae","LC",0.6292924284935
+"Symposiachrus bimaculatus","LC",0.688369512557983
+"Symposiachrus melanopterus","LC",0.598472356796265
+"Symposiachrus nigrotectus","NT",0.38268506526947
+"Syrigma sanctimartini","LC",0.216949641704559
+"Tachybaptus tricolor","LC",0.76968377828598
+"Tadorna tadorna x ferruginea","LC",0.407848745584488
+"Tanysiptera hydrocharis","LC",0.586712121963501
+"Tarsiger albocoeruleus","LC",0.928556203842163
+"Thalasseus acuflavidus","LC",0.556984186172485
+"Thalasseus albididorsalis","LC",0.702536821365356
+"Thambetochen chauliodous","EN",0.272232085466385
+"Thamnistes rufescens","LC",0.70600152015686
+"Thamnolaea coronata","LC",0.727422118186951
+"Thamnophilus cearensis","VU",0.278907895088196
+"Thomasococcyx philohippus","VU",0.278961151838303
+"Thraupis cyanoptera","LC",0.888943910598755
+"Threskiornis molucca","LC",0.983416080474854
+"Tinamus resonans","LC",0.396924525499344
+"Tityra leucura","NT",0.236063152551651
+"Tockus kempi","LC",0.916664659976959
+"Tockus ruahae","LC",0.951852977275848
+"Tockus rufirostris","LC",0.973312318325043
+"Todiramphus albicilla","CR",0.213066145777702
+"Todiramphus colonus","LC",0.304073214530945
+"Todiramphus sacer","LC",0.957608580589294
+"Todiramphus sordidus","LC",0.874821782112122
+"Todiramphus tristrami","LC",0.850524961948395
+"Trogon caligatus","LC",0.977922439575195
+"Trogon ramonianus","LC",0.94560045003891
+"Trogon strigilatus","VU",0.412282228469849
+"Turdus atrogularis x eunomusnaumanni","LC",0.696742653846741
+"Turdus bougainvillei","LC",0.519057989120483
+"Turdus daguae","LC",0.456194788217545
+"Turdus deningeri","NT",0.353637337684631
+"Turdus erythropleurus","LC",0.254922896623611
+"Turdus flavirostris","LC",0.240577653050423
+"Turdus heinrothi","NT",0.440606534481049
+"Turdus javanicus","LC",0.823708295822144
+"Turdus kulambangrae","NT",0.392865747213364
+"Turdus mindorensis","NT",0.229613736271858
+"Turdus murinus","LC",0.828297734260559
+"Turdus nigrorum","LC",0.511001646518707
+"Turdus papuensis","LC",0.962018966674805
+"Turdus pritzbueri","LC",0.312827676534653
+"Turdus ruficeps","LC",0.814842820167542
+"Turdus samoensis","LC",0.394931674003601
+"Turdus schlegelii","LC",0.701000571250916
+"Turdus thomassoni","LC",0.769440293312073
+"Turdus vanikorensis","LC",0.838116586208344
+"Turdus xanthopus","LC",0.35107421875
+"Turnix worcesteri","CR",0.213569819927216
+"Tyto deroepstorffi","NT",0.376308023929596
+"Tyto furcata","LC",0.962209701538086
+"Tyto javanica","LC",0.982724606990814
+"Tyto prigoginei","NT",0.354188770055771
+"Tyto sororcula","LC",0.823249101638794
+"Upupa africana","LC",0.982668101787567
+"Urorhipis rufifrons","LC",0.927816152572632
+"Vireosylva chivi","CR",0.226982295513153
+"Waimanu manneringi","LC",0.248174712061882
+"Wilaru prideauxi","LC",0.547203302383423
+"Xanthomixis tenebrosa","EN",0.28146031498909
+"Xenoperdix obscuratus","LC",0.260591983795166
+"Xenops mexicanus","LC",0.952445805072784
+"Yumenornis huangi","LC",0.911988019943237
+"Yungipicus moluccensis","LC",0.906159162521362
+"Zimmerius flavidifrons","VU",0.382849335670471
+"Zimmerius minimus","EN",0.260417819023132
+"Zonaeginthus castanotis","LC",0.380879938602448
+"Zoothera imbricata","LC",0.302894622087479
+"Zoothera neilgherriensis","LC",0.834324777126312
+"Zosterops montanus","LC",0.5213423371315
+"Zosterops novae","LC",0.404357999563217
+"Zosterops salvadorii","NT",0.388763815164566

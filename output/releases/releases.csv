@@ -1,2 +1,2 @@
 "version","number","date","max_epochs_bnn","iucnn_version","groups_rerun"
-"v1",1,"2026-12-01",1000,"4.0.0","amphibians;birds;mammals;orchids;orchids_IUCNN;reptiles"
+"v1","1","2026-12-05","1000000","4.0.0","amphibians;birds;mammals;orchids;orchids_IUCNN;reptiles"

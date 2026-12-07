@@ -165,13 +165,27 @@ if (run_mode == "test") {
     old_keys <- paste(old$file, old$md5)
     changed <- c(setdiff(new_keys, old_keys), setdiff(old_keys, new_keys))
     
-    if (length(changed) == 0) {
-      stop("Inputs have not changed since ", previous, ", no new release")
+#    if (length(changed) == 0) {
+#      stop("Inputs have not changed since ", previous, ", no new release")
+#    }
+#    
+#    changed_groups <- unique(sub("/.*", "", changed))
+#    
+#    if (!any(c("official", "human_footprint") %in% changed_groups)) {
+#      to_run <- intersect(folders, changed_groups)
+#    }
+    epochs_changed <- max_epochs_bnn != tail(log$max_epochs_bnn, 1)
+    
+    if (length(changed) == 0 && !epochs_changed) {
+      stop("Inputs and BNN epochs have not changed since ",
+           previous, ", no new release")
     }
     
     changed_groups <- unique(sub("/.*", "", changed))
     
-    if (!any(c("official", "human_footprint") %in% changed_groups)) {
+    if (epochs_changed) {
+      to_run <- folders
+    } else if (!any(c("official", "human_footprint") %in% changed_groups)) {
       to_run <- intersect(folders, changed_groups)
     }
   }
@@ -294,6 +308,12 @@ for (folder in to_run) {
       pred,
       file.path(out_root, folder,
                 paste0("predictions_", model_type, ".rds"))
+    )
+    # Save trained model object and evaluation results
+    saveRDS(
+      m1,
+      file.path(out_root, folder,
+                paste0("model_", model_type, ".rds"))
     )
   }
 }

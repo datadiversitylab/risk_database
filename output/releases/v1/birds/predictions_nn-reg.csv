@@ -1,132 +1,132 @@
 "species","predicted_status","confidence"
-"Acanthis carduelis","NT",NA
+"Acanthis carduelis","CR",NA
 "Acanthis hornemanni","LC",NA
 "Accipiter chionogaster","LC",NA
 "Accipiter erythronemius","NT",NA
 "Accipiter ventralis","LC",NA
 "Acrocephalus baeticatus","LC",NA
-"Acrocephalus palustris x scirpaceus","EN",NA
-"Aegintha ruficauda","NT",NA
-"Aegithalos sharpei","EN",NA
+"Acrocephalus palustris x scirpaceus","CR",NA
+"Aegintha ruficauda","LC",NA
+"Aegithalos sharpei","VU",NA
 "Aerodramus amelis","LC",NA
-"Aerodramus ceramensis","NT",NA
+"Aerodramus ceramensis","LC",NA
 "Aerodramus germani","LC",NA
-"Aerodramus ocistus","NT",NA
+"Aerodramus ocistus","LC",NA
 "Aerodramus orientalis","LC",NA
-"Aerodramus papuensis","LC",NA
+"Aerodramus papuensis","NT",NA
 "Aerodramus sororum","LC",NA
-"Aerodramus whiteheadi","EN",NA
-"Aethopyga decorosa","VU",NA
-"Aethopyga jefferyi","VU",NA
-"Aethopyga tibolii","VU",NA
-"Aidemosyne cantans","VU",NA
+"Aerodramus whiteheadi","NT",NA
+"Aethopyga decorosa","NT",NA
+"Aethopyga jefferyi","LC",NA
+"Aethopyga tibolii","LC",NA
+"Aidemosyne cantans","EN",NA
 "Ailuroedus arfakianus","LC",NA
-"Ailuroedus astigmaticus","LC",NA
+"Ailuroedus astigmaticus","NT",NA
 "Ailuroedus geislerorum","LC",NA
 "Ailuroedus jobiensis","NT",NA
-"Ailuroedus maculosus","NT",NA
+"Ailuroedus maculosus","LC",NA
 "Ailuroedus melanocephalus","LC",NA
 "Ailuroedus stonii","LC",NA
-"Alauda aroensis","NT",NA
+"Alauda aroensis","VU",NA
 "Alcippe davidi","LC",NA
 "Alcippe fratercula","LC",NA
 "Alcippe hueti","LC",NA
 "Alisteranus cinctus","CR",NA
 "Alopecoenas beccarii","LC",NA
-"Amaurospiza aequatorialis","NT",NA
-"Amaurospiza carrizalensis","VU",NA
+"Amaurospiza aequatorialis","LC",NA
+"Amaurospiza carrizalensis","LC",NA
 "Amblyornis germanus","LC",NA
-"Amphilais seebohmi","VU",NA
-"Amytornis oweni","LC",NA
-"Amytornis rowleyi","NT",NA
+"Amphilais seebohmi","CR",NA
+"Amytornis oweni","NT",NA
+"Amytornis rowleyi","LC",NA
 "Amytornis whitei","LC",NA
 "Anarhynchus nivosus","LC",NA
-"Anas acuta x Mareca sibilatrix","EN",NA
-"Anas acuta x platyrhynchos","NT",NA
-"Anas crecca carolinensis x crecca","EN",NA
-"Anas crecca x Mareca strepera","VU",NA
-"Anas crecca x Sibirionetta formosa","EN",NA
-"Anas crecca x Spatula querquedula","NT",NA
+"Anas acuta x Mareca sibilatrix","CR",NA
+"Anas acuta x platyrhynchos","VU",NA
+"Anas crecca carolinensis x crecca","VU",NA
+"Anas crecca x Mareca strepera","LC",NA
+"Anas crecca x Sibirionetta formosa","NT",NA
+"Anas crecca x Spatula querquedula","LC",NA
 "Anas diazi","LC",NA
 "Anas kurochkini","CR",NA
-"Anas platyrhynchos x crecca","VU",NA
+"Anas platyrhynchos x crecca","NT",NA
 "Anas rubripes x platyrhynchos","LC",NA
 "Anchigyps voorhiesi","CR",NA
-"Anser albifrons x Branta canadensis","NT",NA
-"Anser albifrons x Branta leucopsis","VU",NA
-"Anser albifrons x anser","VU",NA
+"Anser albifrons x Branta canadensis","LC",NA
+"Anser albifrons x Branta leucopsis","LC",NA
+"Anser albifrons x anser","LC",NA
 "Anser albifrons x caerulescens","CR",NA
-"Anser albifrons x erythropus","VU",NA
+"Anser albifrons x erythropus","LC",NA
 "Anser anser x Branta canadensis","LC",NA
-"Anser anser x Branta leucopsis","NT",NA
-"Anser anser x caerulescens","VU",NA
-"Anser anser x indicus","VU",NA
-"Anser caerulescens x canagicus","EN",NA
-"Anser caerulescens x rossii","NT",NA
+"Anser anser x Branta leucopsis","LC",NA
+"Anser anser x caerulescens","LC",NA
+"Anser anser x indicus","LC",NA
+"Anser caerulescens x canagicus","CR",NA
+"Anser caerulescens x rossii","EN",NA
 "Anser canagicus x Branta leucopsis","EN",NA
-"Anser canagicus x anser","EN",NA
-"Anser cygnoides x Branta canadensis","VU",NA
+"Anser canagicus x anser","CR",NA
+"Anser cygnoides x Branta canadensis","LC",NA
 "Anser cygnoides x anser","EN",NA
 "Anser cygnoides x indicus","CR",NA
-"Anser erythropus x Branta leucopsis","NT",NA
-"Anser fabalisserrirostris x anser","VU",NA
+"Anser erythropus x Branta leucopsis","LC",NA
+"Anser fabalisserrirostris x anser","LC",NA
 "Anser fabalisserrirostris x indicus","EN",NA
-"Anser indicus x Branta canadensis","NT",NA
-"Anser indicus x Branta leucopsis","NT",NA
+"Anser indicus x Branta canadensis","LC",NA
+"Anser indicus x Branta leucopsis","LC",NA
 "Anser indicus x caerulescens","EN",NA
-"Anser indicus x canagicus","EN",NA
+"Anser indicus x canagicus","CR",NA
 "Anser serrirostris","LC",NA
 "Anthus australis","LC",NA
 "Anthus longicaudatus","LC",NA
-"Anthus pseudosimilis","NT",NA
-"Anthus ruficollis","NT",NA
-"Aphelocoma insularis","NT",NA
+"Anthus pseudosimilis","LC",NA
+"Anthus ruficollis","LC",NA
+"Aphelocoma insularis","LC",NA
 "Aphelocoma woodhouseii","LC",NA
-"Aptenodytes ridgeni","EN",NA
+"Aptenodytes ridgeni","NT",NA
 "Apteribis glenos","CR",NA
-"Apteryx maxima","NT",NA
-"Aptornis otidiformis","EN",NA
+"Apteryx maxima","LC",NA
+"Aptornis otidiformis","CR",NA
 "Aptornis proasciarostratus","EN",NA
 "Apus cooki","LC",NA
 "Apus leuconyx","LC",NA
 "Apus salimalii","LC",NA
-"Apus sladeniae","NT",NA
+"Apus sladeniae","LC",NA
 "Arachnothera everetti","LC",NA
 "Arborophila diversa","NT",NA
-"Archaeopteryx lithographica","EN",NA
-"Archaeospheniscus lopdellorum","EN",NA
-"Archaeospheniscus lowei","EN",NA
-"Ardea cinerea x alba","NT",NA
+"Archaeopteryx lithographica","CR",NA
+"Archaeospheniscus lopdellorum","CR",NA
+"Archaeospheniscus lowei","CR",NA
+"Ardea cinerea x alba","LC",NA
 "Ardea coromanda","LC",NA
 "Argya huttoni","LC",NA
-"Arizelocichla kakamegae","VU",NA
+"Arizelocichla kakamegae","NT",NA
 "Arizelocichla kikuyuensis","LC",NA
 "Astur atricapillus","LC",NA
 "Astur chilensis","LC",NA
-"Australornis lovei","EN",NA
-"Austrartamus melanops","EN",NA
-"Aythya ferina x fuligula","VU",NA
-"Aythya ferina x nyroca","NT",NA
-"Aythya fuligula x collaris","VU",NA
-"Aythya fuligula x marila","NT",NA
-"Aythya nyroca x fuligula","EN",NA
+"Australornis lovei","CR",NA
+"Austrartamus melanops","CR",NA
+"Aythya ferina x fuligula","NT",NA
+"Aythya ferina x nyroca","EN",NA
+"Aythya fuligula x collaris","LC",NA
+"Aythya fuligula x marila","LC",NA
+"Aythya nyroca x fuligula","CR",NA
 "Basileuterus delattrii","LC",NA
 "Bathmocercus cerviniventris","LC",NA
 "Bathygnathus borealis","CR",NA
 "Batrachostomus affinis","LC",NA
-"Batrachostomus chaseni","NT",NA
+"Batrachostomus chaseni","LC",NA
 "Borvocarbo tardatus","CR",NA
 "Branta canadensis x Anser caerulescens","VU",NA
-"Branta hutchinsii x leucopsis","VU",NA
-"Branta leucopsis x Anser caerulescens","VU",NA
+"Branta hutchinsii x leucopsis","LC",NA
+"Branta leucopsis x Anser caerulescens","LC",NA
 "Branta leucopsis x Anser rossii","VU",NA
-"Branta leucopsis x bernicla","VU",NA
-"Branta leucopsis x canadensis","NT",NA
-"Branta leucopsis x ruficollis","EN",NA
+"Branta leucopsis x bernicla","NT",NA
+"Branta leucopsis x canadensis","LC",NA
+"Branta leucopsis x ruficollis","VU",NA
 "Buchanga leucophaea","VU",NA
-"Buteo bannermani","NT",NA
+"Buteo bannermani","LC",NA
 "Buteogallus irpus","CR",NA
-"Buteogallus meriodionalis","NT",NA
+"Buteogallus meriodionalis","LC",NA
 "Butorides atricapilla","LC",NA
 "Butorides sundevalli","NT",NA
 "Butorides virescens","LC",NA
@@ -136,52 +136,52 @@
 "Cacomantis virescens","LC",NA
 "Camaroptera brevicaudata","LC",NA
 "Caprimulgus nigriscapularis","LC",NA
-"Caprimulgus prigoginei","VU",NA
+"Caprimulgus prigoginei","LC",NA
 "Caprimulgus ritae","LC",NA
-"Caracara creightoni","EN",NA
+"Caracara creightoni","CR",NA
 "Carpodacus davidianus","LC",NA
 "Carpodacus grandis","LC",NA
-"Cecropis badia","NT",NA
+"Cecropis badia","LC",NA
 "Cecropis melanocrissus","LC",NA
 "Cecropis rufula","LC",NA
 "Celeus grammicus","LC",NA
 "Centropus burchellii","LC",NA
-"Cercomacra iterata","VU",NA
-"Cercomacra mura","VU",NA
-"Cercomacra raucisona","NT",NA
-"Cercomacra sclateri","NT",NA
-"Cercotrichas minor","VU",NA
-"Certhia familiaris x brachydactyla","VU",NA
+"Cercomacra iterata","NT",NA
+"Cercomacra mura","EN",NA
+"Cercomacra raucisona","LC",NA
+"Cercomacra sclateri","VU",NA
+"Cercotrichas minor","CR",NA
+"Certhia familiaris x brachydactyla","LC",NA
 "Certhilauda benguelensis","LC",NA
 "Certhilauda brevirostris","NT",NA
 "Ceyx malaitae","NT",NA
 "Changmaornis houi","CR",NA
-"Charmosynopsis toxopei","NT",NA
-"Chenorhamphus campbelli","EN",NA
-"Chersomanes beesleyi","VU",NA
-"Chionoides australiensis","EN",NA
-"Chloris septentrionalis","EN",NA
-"Chlorocichla prigoginei","NT",NA
+"Charmosynopsis toxopei","VU",NA
+"Chenorhamphus campbelli","NT",NA
+"Chersomanes beesleyi","LC",NA
+"Chionoides australiensis","CR",NA
+"Chloris septentrionalis","CR",NA
+"Chlorocichla prigoginei","VU",NA
 "Chlorostilbon melanorhynchus","LC",NA
-"Chlorura borneensis","VU",NA
+"Chlorura borneensis","NT",NA
 "Chlorura intermedia","EN",NA
-"Ciconia maltha","NT",NA
+"Ciconia maltha","VU",NA
 "Cinclosoma clarum","LC",NA
-"Cinnyris hofmanni","NT",NA
-"Circus macrourus x cyaneus","NT",NA
+"Cinnyris hofmanni","VU",NA
+"Circus macrourus x cyaneus","LC",NA
 "Circus macrourus x pygargus","LC",NA
 "Cisticola distinctus","LC",NA
 "Cisticola lepe","NT",NA
-"Cisticola restrictus","VU",NA
-"Clanga pomarina x clanga","NT",NA
-"Coereba mexicana","EN",NA
+"Cisticola restrictus","LC",NA
+"Clanga pomarina x clanga","LC",NA
+"Coereba mexicana","CR",NA
 "Colibri cyanotus","LC",NA
-"Colinus suilium","EN",NA
+"Colinus suilium","CR",NA
 "Collocalia affinis","LC",NA
 "Collocalia dodgei","NT",NA
 "Collocalia isonota","LC",NA
 "Collocalia marginata","LC",NA
-"Collocalia natalis","LC",NA
+"Collocalia natalis","VU",NA
 "Collocalia neglecta","LC",NA
 "Collocalia sumbawae","LC",NA
 "Collocalia uropygialis","LC",NA
@@ -190,110 +190,110 @@
 "Corapipo altera","LC",NA
 "Corvus celebensis","LC",NA
 "Corvus cornix","LC",NA
-"Corvus corone corone x cornix","LC",NA
+"Corvus corone corone x cornix","NT",NA
 "Corvus culminatus","LC",NA
 "Corvus levaillantii","LC",NA
-"Corvus minutus","LC",NA
+"Corvus minutus","NT",NA
 "Corvus peregrinus","CR",NA
 "Corvus philippinus","LC",NA
-"Corvus pliocaenus","EN",NA
-"Corvus pusillus","NT",NA
+"Corvus pliocaenus","CR",NA
+"Corvus pusillus","LC",NA
 "Corvus samarensis","NT",NA
-"Corvus sardus","EN",NA
+"Corvus sardus","CR",NA
 "Corvus scapularis","LC",NA
 "Corvus sierramadrensis","NT",NA
 "Corvus sylvestris","CR",NA
 "Corypha athi","LC",NA
-"Corypha kabalii","VU",NA
+"Corypha kabalii","NT",NA
 "Corypha kidepoensis","NT",NA
-"Corypha kurrae","NT",NA
-"Corypha nigrescens","NT",NA
+"Corypha kurrae","LC",NA
+"Corypha nigrescens","LC",NA
 "Cossypha fasciiventris","CR",NA
-"Cracticus hypoleucus","EN",NA
+"Cracticus hypoleucus","CR",NA
 "Cracticus quoyi","LC",NA
 "Craspedophora magnifica","VU",NA
 "Crithagra whytii","LC",NA
 "Crucirostra brachyrhynchos","CR",NA
 "Crucirostra orientalis","CR",NA
 "Curruca iberiae","LC",NA
-"Cyanistes caeruleus x Parus major","NT",NA
-"Cyanistes cyanus x caeruleus","EN",NA
+"Cyanistes caeruleus x Parus major","LC",NA
+"Cyanistes cyanus x caeruleus","CR",NA
 "Cyanocorax luxuosus","LC",NA
 "Cyanomitra veroxii","LC",NA
-"Cyanoramphus saisseti","NT",NA
+"Cyanoramphus saisseti","VU",NA
 "Cyanoramphus subflavescens","CR",NA
-"Cyclarhis flaviventris","EN",NA
-"Cygnus cygnus x olor","VU",NA
+"Cyclarhis flaviventris","CR",NA
+"Cygnus cygnus x olor","LC",NA
 "Cyornis pallipes","NT",NA
 "Cypseloides storeri","LC",NA
 "Dasornis abdoun","CR",NA
 "Delichon urbicum x Hirundo rustica","LC",NA
-"Delichon urbicum x Riparia riparia","VU",NA
-"Dendrocitta sinensis","EN",NA
+"Delichon urbicum x Riparia riparia","LC",NA
+"Dendrocitta sinensis","CR",NA
 "Dendrocopos leucotos x major","EN",NA
-"Diatropura progne","VU",NA
-"Dicaeum aeruginosum","VU",NA
+"Diatropura progne","LC",NA
+"Dicaeum aeruginosum","NT",NA
 "Dicaeum dayakorum","NT",NA
-"Dicaeum virescens","NT",NA
+"Dicaeum virescens","LC",NA
 "Dunstanetta johnstoneorum","EN",NA
-"Duntroonornis parvus","EN",NA
-"Egretta dimorpha","NT",NA
+"Duntroonornis parvus","CR",NA
+"Egretta dimorpha","LC",NA
 "Elaenia chilensis","LC",NA
-"Emberiza leucocephalos x citrinella","NT",NA
-"Emberiza schoeniclus x citrinella","EN",NA
-"Emberiza schoeniclus x rustica","EN",NA
-"Emberiza vincenti","LC",NA
-"Eremomela salvadorii","EN",NA
+"Emberiza leucocephalos x citrinella","LC",NA
+"Emberiza schoeniclus x citrinella","CR",NA
+"Emberiza schoeniclus x rustica","CR",NA
+"Emberiza vincenti","NT",NA
+"Eremomela salvadorii","LC",NA
 "Erythrogenys imberbis","LC",NA
 "Erythropitta meeki","LC",NA
-"Erythrura regia","VU",NA
-"Estrilda nigriloris","NT",NA
-"Estrilda ochrogaster","NT",NA
+"Erythrura regia","EN",NA
+"Estrilda nigriloris","LC",NA
+"Estrilda ochrogaster","LC",NA
 "Eudynamys melanorhynchus","LC",NA
 "Eudyptes filholi","LC",NA
 "Evgenavis nobilis","CR",NA
-"Falcinellus striatus","LC",NA
+"Falcinellus striatus","VU",NA
 "Falco oespertinus","CR",NA
 "Falco rupicolus","LC",NA
 "Ficedula hodgsonii","LC",NA
-"Ficedula hypoleuca x albicollis","NT",NA
+"Ficedula hypoleuca x albicollis","LC",NA
 "Ficedula speculigera","LC",NA
 "Flexomornis howei","CR",NA
 "Forpus crassirostris","LC",NA
 "Frederickena fulva","LC",NA
-"Fregetta lineata","EN",NA
+"Fregetta lineata","CR",NA
 "Fumicollis hoffmani","CR",NA
 "Galerida macrorhyncha","LC",NA
 "Gallinago azovica","CR",NA
-"Gavia immer x arctica","EN",NA
+"Gavia immer x arctica","LC",NA
 "Geothlypis velata","LC",NA
 "Glaucidium californicum","LC",NA
 "Glaucidium cobanense","LC",NA
 "Glaucidium explorator","CR",NA
-"Glaucidium hoskinsii","NT",NA
+"Glaucidium hoskinsii","LC",NA
 "Gobipteryx minuta","CR",NA
 "Graculavus velox","CR",NA
 "Grallaria alvarezi","EN",NA
-"Grallaria ayacuchensis","NT",NA
-"Grallaria cajamarcae","VU",NA
+"Grallaria ayacuchensis","LC",NA
+"Grallaria cajamarcae","LC",NA
 "Grallaria centralis","LC",NA
-"Grallaria cochabambae","NT",NA
+"Grallaria cochabambae","LC",NA
 "Grallaria gravesi","LC",NA
 "Grallaria obscura","LC",NA
 "Grallaria occabambae","LC",NA
 "Grallaria oneilli","LC",NA
 "Grallaria saturata","LC",NA
-"Grallaria sinaensis","EN",NA
+"Grallaria sinaensis","NT",NA
 "Grallaria spatiator","EN",NA
-"Granatina ianthogaster","VU",NA
+"Granatina ianthogaster","EN",NA
 "Guyramemua affine","LC",NA
 "Gymnogyps kofordi","CR",NA
 "Haematopus bachmani","LC",NA
-"Hakawai melvillei","EN",NA
+"Hakawai melvillei","CR",NA
 "Harpagornis moorei","EN",NA
 "Herpsilochmus frater","LC",NA
 "Hesperornis regalis","LC",NA
-"Heteryphantes nigricollis","VU",NA
+"Heteryphantes nigricollis","EN",NA
 "Hierococcyx tiganada","LC",NA
 "Himantopus leucocephalus","LC",NA
 "Himantopus melanurus","LC",NA
@@ -306,29 +306,29 @@
 "Hylopezus whittakeri","LC",NA
 "Hylophilus moxensis","NT",NA
 "Hypargus monteiri","NT",NA
-"Hyphantornis intermedius","NT",NA
-"Hypocnemis implicata","VU",NA
-"Hypocnemis ochraceiventris","VU",NA
+"Hyphantornis intermedius","LC",NA
+"Hypocnemis implicata","LC",NA
+"Hypocnemis ochraceiventris","LC",NA
 "Hypogramma hypogrammicum","LC",NA
 "Hypsipetes guimarasensis","LC",NA
 "Hypsipetes mindorensis","LC",NA
 "Ichthyaetus melanocephalus x Chroicocephalus ridibundus","EN",NA
-"Ichthyaetus melanocephalus x Larus canus","EN",NA
+"Ichthyaetus melanocephalus x Larus canus","CR",NA
 "Indicator conirostris","LC",NA
 "Iole cacharensis","LC",NA
 "Iole crypta","LC",NA
 "Jeholornis curvipes","CR",NA
 "Jeholornis prima","CR",NA
 "Jiuquanornis niui","CR",NA
-"Kaiika maxwelli","EN",NA
-"Kairuku grebneffi","EN",NA
-"Kairuku waitaki","EN",NA
-"Korora oliveri","EN",NA
+"Kaiika maxwelli","CR",NA
+"Kairuku grebneffi","CR",NA
+"Kairuku waitaki","CR",NA
+"Korora oliveri","CR",NA
 "Kuiornis indicator","EN",NA
-"Kuntur cardenasi","LC",NA
+"Kuntur cardenasi","NT",NA
 "Lagonosticta landanae","NT",NA
 "Lamprocolius chloropterus","EN",NA
-"Lamprocorax metallicus","EN",NA
+"Lamprocorax metallicus","NT",NA
 "Laniarius major","LC",NA
 "Laniarius willardi","LC",NA
 "Lanius humeralis","LC",NA
@@ -336,337 +336,337 @@
 "Larus argentatus x hyperboreus","NT",NA
 "Larus argentatus x marinus","VU",NA
 "Larus brachyrhynchus","LC",NA
-"Larus cachinnans x argentatus","VU",NA
+"Larus cachinnans x argentatus","LC",NA
 "Larus cachinnans x michahellis","VU",NA
 "Larus canus x Chroicocephalus ridibundus","EN",NA
 "Larus fuscus x argentatus","VU",NA
 "Larus vegae","LC",NA
-"Lepidocolaptes layardi","VU",NA
+"Lepidocolaptes layardi","NT",NA
 "Lepidothrix velutina","LC",NA
 "Leucocarbo bransfieldensis","NT",NA
-"Leucocarbo georgianus","NT",NA
-"Leucocarbo melanogenis","LC",NA
-"Leucocarbo nivalis","LC",NA
+"Leucocarbo georgianus","LC",NA
+"Leucocarbo melanogenis","CR",NA
+"Leucocarbo nivalis","EN",NA
 "Leucosticte sillemi","LC",NA
-"Lewinia mirifica","EN",NA
+"Lewinia mirifica","NT",NA
 "Limnofregata azygosternon","CR",NA
 "Limnofregata hutchisoni","CR",NA
-"Lithornis vulturinus","EN",NA
-"Loborhamphus nobilis","LC",NA
-"Lobotos oriolinus","VU",NA
-"Locustella naevia x lanceolata","EN",NA
+"Lithornis vulturinus","CR",NA
+"Loborhamphus nobilis","NT",NA
+"Lobotos oriolinus","NT",NA
+"Locustella naevia x lanceolata","CR",NA
 "Locustella timorensis","VU",NA
-"Lonchura nigriceps","EN",NA
+"Lonchura nigriceps","LC",NA
 "Longipteryx chaoyangensis","CR",NA
-"Lophodytes cucullatus x Mergellus albellus","VU",NA
+"Lophodytes cucullatus x Mergellus albellus","NT",NA
 "Lophorina niedda","VU",NA
 "Loxia sinesciuris","LC",NA
 "Lyrurus tetrix x Tetrao urogallus","LC",NA
 "Machlolophus aplonotus","LC",NA
 "Macropygia doreya","LC",NA
 "Macropygia modiglianii","NT",NA
-"Mancalla lucasi","VU",NA
-"Mancalla vegrandis","EN",NA
-"Manu antiquus","EN",NA
-"Manucodia alter","VU",NA
-"Manuherikia douglasi","EN",NA
-"Manuherikia lacustrina","EN",NA
-"Manuherikia minuta","EN",NA
+"Mancalla lucasi","NT",NA
+"Mancalla vegrandis","CR",NA
+"Manu antiquus","CR",NA
+"Manucodia alter","NT",NA
+"Manuherikia douglasi","CR",NA
+"Manuherikia lacustrina","CR",NA
+"Manuherikia minuta","CR",NA
 "Mareca americana x penelope","LC",NA
-"Mareca penelope x Anas acuta","VU",NA
-"Mareca penelope x Anas platyrhynchos","NT",NA
-"Mareca strepera x Anas platyrhynchos","NT",NA
-"Marplesornis novaezealandiae","EN",NA
+"Mareca penelope x Anas acuta","LC",NA
+"Mareca penelope x Anas platyrhynchos","LC",NA
+"Mareca strepera x Anas platyrhynchos","LC",NA
+"Marplesornis novaezealandiae","NT",NA
 "Matuku otagoense","EN",NA
-"Megapomatorhinus erythrogenys","NT",NA
+"Megapomatorhinus erythrogenys","VU",NA
 "Megascops alagoensis","NT",NA
 "Megascops centralis","LC",NA
 "Megascops roraimae","LC",NA
 "Melanerpes santacruzi","LC",NA
-"Milvus milvus x migrans","VU",NA
-"Miomancalla howardi","EN",NA
-"Miotadorna sanctibathansi","EN",NA
-"Mirafra pulpa","NT",NA
-"Molothrus bonairensis","CR",NA
+"Milvus milvus x migrans","LC",NA
+"Miomancalla howardi","CR",NA
+"Miotadorna sanctibathansi","CR",NA
+"Mirafra pulpa","LC",NA
+"Molothrus bonairensis","EN",NA
 "Monticola bensoni","CR",NA
 "Monticola cinclorhynchus","LC",NA
-"Motacilla citreola x flava","VU",NA
+"Motacilla citreola x flava","NT",NA
 "Motacilla flaoa","LC",NA
-"Munia bichenovii","NT",NA
+"Munia bichenovii","VU",NA
 "Muriwaimanu tuatahi","VU",NA
 "Muscicapa infuscata","LC",NA
-"Muscicapa itombwensis","VU",NA
-"Muscicapa sodhii","NT",NA
+"Muscicapa itombwensis","LC",NA
+"Muscicapa sodhii","LC",NA
 "Muscicapa toitoi","CR",NA
-"Muscicapa williamsoni","NT",NA
-"Muscicapella hodgsoni","NT",NA
-"Mustelirallus colombianus","NT",NA
-"Mycteria wetmorei","EN",NA
-"Myiomela sumatrana","NT",NA
+"Muscicapa williamsoni","LC",NA
+"Muscicapella hodgsoni","LC",NA
+"Mustelirallus colombianus","LC",NA
+"Mycteria wetmorei","NT",NA
+"Myiomela sumatrana","LC",NA
 "Myrmotherula cinereiventris","LC",NA
-"Myrmotherula garbei","NT",NA
-"Myrmotherula omissa","VU",NA
-"Myrmotherula paraensis","VU",NA
+"Myrmotherula garbei","LC",NA
+"Myrmotherula omissa","LC",NA
+"Myrmotherula paraensis","LC",NA
 "Myzomela albigula","LC",NA
-"Myzomela babarensis","VU",NA
+"Myzomela babarensis","LC",NA
 "Myzomela irianawidodoae","LC",NA
 "Myzomela wahe","NT",NA
-"Neilus sansomae","EN",NA
+"Neilus sansomae","CR",NA
 "Nelepsittacus daphneleeae","EN",NA
-"Nelepsittacus donmertoni","EN",NA
-"Nelepsittacus minimus","EN",NA
-"Neomorphus squamiger","VU",NA
+"Nelepsittacus donmertoni","CR",NA
+"Nelepsittacus minimus","CR",NA
+"Neomorphus squamiger","LC",NA
 "Neophron percnopteru","CR",NA
-"Neostrepera versicolor","VU",NA
-"Nesillas longicaudata","NT",NA
+"Neostrepera versicolor","NT",NA
+"Nesillas longicaudata","VU",NA
 "Nesotriccus maranonicus","LC",NA
-"Netta rufina x Aythya ferina","VU",NA
-"Netta rufina x Aythya fuligula","VU",NA
+"Netta rufina x Aythya ferina","LC",NA
+"Netta rufina x Aythya fuligula","LC",NA
 "Nisaetus kelaarti","LC",NA
 "Northiella narethae","NT",NA
-"Nothura chacoensis","VU",NA
+"Nothura chacoensis","EN",NA
 "Notochen bannockburnensis","EN",NA
 "Numenius hudsonicus","LC",NA
 "Nystalus obamai","LC",NA
-"Nystalus striatipectus","NT",NA
+"Nystalus striatipectus","LC",NA
 "Oceanites gracilis","NT",NA
-"Oceanites pincoyae","VU",NA
+"Oceanites pincoyae","CR",NA
 "Ocreatus addae","LC",NA
 "Ocreatus peruanus","LC",NA
 "Odontospiza griseicapilla","LC",NA
 "Oenanthe dubia","LC",NA
 "Oenanthe heuglini","LC",NA
-"Oriolus celebensis","LC",NA
-"Oriolus luteolus","EN",NA
-"Ornimegalonyx oteroi","EN",NA
-"Ortalis ruficeps","NT",NA
+"Oriolus celebensis","VU",NA
+"Oriolus luteolus","VU",NA
+"Ornimegalonyx oteroi","CR",NA
+"Ortalis ruficeps","LC",NA
 "Ortygospiza fuscocrissa","NT",NA
-"Ortygospiza gabonensis","VU",NA
+"Ortygospiza gabonensis","NT",NA
 "Otus madagascariensis","NT",NA
 "Pachycephala citreogaster","LC",NA
 "Pachycephala graeffii","LC",NA
-"Pachycephala johni","NT",NA
-"Pachycephala occidentalis","NT",NA
+"Pachycephala johni","LC",NA
+"Pachycephala occidentalis","LC",NA
 "Pachycorioolithus jinyunensis","CR",NA
 "Pachydyptes ponderosus","VU",NA
 "Pachyglossa olivacea","LC",NA
 "Pachyramphus salvini","LC",NA
-"Palaeeudyptes antarcticus","VU",NA
-"Palaeeudyptes marplesi","NT",NA
+"Palaeeudyptes antarcticus","LC",NA
+"Palaeeudyptes marplesi","VU",NA
 "Palaelodus aotearoa","EN",NA
-"Palaeortyx volans","EN",NA
+"Palaeortyx volans","CR",NA
 "Palaeotringa vagans","CR",NA
-"Pampa excellens","NT",NA
-"Pampa pampa","VU",NA
+"Pampa excellens","VU",NA
+"Pampa pampa","NT",NA
 "Paradisea mirabilis","LC",NA
 "Parapengornis eurycaudatus","CR",NA
-"Paraptenodytes antarcticus","EN",NA
-"Parmoptila ansorgei","VU",NA
-"Parotia duivenbodei","EN",NA
+"Paraptenodytes antarcticus","LC",NA
+"Parmoptila ansorgei","LC",NA
+"Parotia duivenbodei","VU",NA
 "Parotia helenae","LC",NA
 "Parus cinereus","LC",NA
-"Passer montanus x domesticus","NT",NA
-"Pelagornis stirtoni","EN",NA
+"Passer montanus x domesticus","LC",NA
+"Pelagornis stirtoni","NT",NA
 "Pelecanoides miokuaka","EN",NA
 "Pellorneum capistratoides","LC",NA
-"Pellorneum poliogene","NT",NA
+"Pellorneum poliogene","VU",NA
 "Penelope bridgesi","LC",NA
 "Penelopides samarensis","LC",NA
 "Pentholaea collaris","NT",NA
-"Perdix palaeoperdix","EN",NA
+"Perdix palaeoperdix","CR",NA
 "Pericrocotus speciosus","LC",NA
 "Pernis apioorus","CR",NA
-"Pernis apivorus x ptilorhynchus","NT",NA
+"Pernis apivorus x ptilorhynchus","LC",NA
 "Petralca austriaca","CR",NA
-"Petronia albigularis","EN",NA
+"Petronia albigularis","NT",NA
 "Petronia saxorum","CR",NA
-"Phaeothlypis semicervina","EN",NA
-"Phalacrocorax nivalis","LC",NA
-"Philemon novaeguineae","NT",NA
+"Phaeothlypis semicervina","CR",NA
+"Phalacrocorax nivalis","EN",NA
+"Philemon novaeguineae","LC",NA
 "Philemon yorki","LC",NA
-"Phoeniculus granti","NT",NA
-"Phoenicurus ochruros x phoenicurus","NT",NA
+"Phoeniculus granti","LC",NA
+"Phoenicurus ochruros x phoenicurus","LC",NA
 "Phyllastrephus alfredi","NT",NA
-"Phylloscopus davisoni","LC",NA
-"Phylloscopus makirensis","LC",NA
+"Phylloscopus davisoni","NT",NA
+"Phylloscopus makirensis","NT",NA
 "Phylloscopus nigrorum","LC",NA
 "Phylloscopus occisinensis","LC",NA
-"Phylloscopus trochilus x collybita","VU",NA
+"Phylloscopus trochilus x collybita","LC",NA
 "Pica bottanensis","LC",NA
 "Pica serica","LC",NA
 "Picoides dorsalis","LC",NA
 "Pikaihao bartlei","EN",NA
 "Piranga lutea","LC",NA
-"Pitta abbotti","NT",NA
+"Pitta abbotti","VU",NA
 "Pitta forsteni","NT",NA
-"Platydyptes amiesi","EN",NA
-"Platydyptes novaezealandiae","EN",NA
-"Podiceps caspicus","NT",NA
-"Poecile cinctus x montanus","EN",NA
-"Poecile montanus x Lophophanes cristatus","VU",NA
-"Poecile palustris x Lophophanes cristatus","VU",NA
-"Pogoniulus makawai","VU",NA
-"Polioptila attenboroughi","NT",NA
-"Polioptila clementsi","VU",NA
+"Platydyptes amiesi","CR",NA
+"Platydyptes novaezealandiae","CR",NA
+"Podiceps caspicus","EN",NA
+"Poecile cinctus x montanus","CR",NA
+"Poecile montanus x Lophophanes cristatus","LC",NA
+"Poecile palustris x Lophophanes cristatus","EN",NA
+"Pogoniulus makawai","EN",NA
+"Polioptila attenboroughi","LC",NA
+"Polioptila clementsi","EN",NA
 "Polioptila facilis","NT",NA
-"Polioptila paraensis","NT",NA
-"Poliospiza striolata","NT",NA
-"Porphyrio indicus","NT",NA
+"Polioptila paraensis","LC",NA
+"Poliospiza striolata","CR",NA
+"Porphyrio indicus","LC",NA
 "Porphyrio madagascariensis","LC",NA
 "Porphyrio melanotus","LC",NA
 "Porphyrio poliocephalus","LC",NA
-"Porphyrio pulverulentus","NT",NA
-"Prinia melanops","NT",NA
+"Porphyrio pulverulentus","LC",NA
+"Prinia melanops","LC",NA
 "Proapteryx micromeros","EN",NA
-"Psilopogon chrysopsis","NT",NA
+"Psilopogon chrysopsis","LC",NA
 "Psittacara brevipes","NT",NA
 "Psittacara strenuus","LC",NA
-"Pterodroma imberi","EN",NA
+"Pterodroma imberi","CR",NA
 "Pterodroma occulta","LC",NA
-"Pteroglossus mariae","NT",NA
+"Pteroglossus mariae","LC",NA
 "Pteruthius annamensis","NT",NA
 "Pteruthius intermedius","LC",NA
-"Pteruthius ripleyi","NT",NA
+"Pteruthius ripleyi","VU",NA
 "Ptilinopus bernsteinii","LC",NA
 "Ptilinopus layardi","LC",NA
 "Ptilopus flavovirescens","LC",NA
 "Puffinus baroli","NT",NA
-"Puffinus boydi","NT",NA
+"Puffinus boydi","LC",NA
 "Pycnonotus conradi","LC",NA
-"Pygoscelis tyreei","EN",NA
+"Pygoscelis tyreei","NT",NA
 "Pyrgita rupestris","CR",NA
-"Pyrgita septentrionalis","EN",NA
+"Pyrgita septentrionalis","CR",NA
 "Pyriglena maura","LC",NA
-"Pyriglena similis","NT",NA
-"Pyrocephalus dubius","VU",NA
+"Pyriglena similis","LC",NA
+"Pyrocephalus dubius","CR",NA
 "Pyrocephalus obscurus","LC",NA
-"Pyromelana flammiceps","EN",NA
+"Pyromelana flammiceps","CR",NA
 "Pyrrhula uchidai","EN",NA
 "Pytelia melba","VU",NA
 "Rallus aequatorialis","LC",NA
-"Ramphastosula aguirrei","LC",NA
+"Ramphastosula aguirrei","EN",NA
 "Ramphocelus icteronotus","LC",NA
-"Ramphocinclus sanctaeluciae","VU",NA
-"Regulus ignicapilla x regulus","VU",NA
+"Ramphocinclus sanctaeluciae","LC",NA
+"Regulus ignicapilla x regulus","NT",NA
 "Remiz macronyx","LC",NA
-"Rhipidura habibiei","VU",NA
-"Rhipidura laguceria","VU",NA
-"Rhizothera dulitensis","LC",NA
+"Rhipidura habibiei","NT",NA
+"Rhipidura laguceria","LC",NA
+"Rhizothera dulitensis","NT",NA
 "Rupephaps taketake","EN",NA
 "Saucerottia hoffmanni","LC",NA
 "Saxicola maurus","LC",NA
 "Saxicola rubicola","LC",NA
-"Saxicola sibilla","NT",NA
+"Saxicola sibilla","LC",NA
 "Saxicola stejnegeri","LC",NA
-"Scepomycter rubehoensis","VU",NA
+"Scepomycter rubehoensis","LC",NA
 "Sclerurus obscurior","LC",NA
-"Scolopax hutchensi","EN",NA
-"Scytalopus androstictus","VU",NA
+"Scolopax hutchensi","CR",NA
+"Scytalopus androstictus","LC",NA
 "Scytalopus frankeae","LC",NA
 "Scytalopus intermedius","NT",NA
 "Scytalopus krabbei","LC",NA
-"Scytalopus whitneyi","VU",NA
+"Scytalopus whitneyi","LC",NA
 "Sericornis maculatus","LC",NA
-"Serinus pseudobarbatus","VU",NA
-"Setopagis maculosa","EN",NA
+"Serinus pseudobarbatus","EN",NA
+"Setopagis maculosa","NT",NA
 "Setophaga aestiva","LC",NA
-"Setophaga goldmani","VU",NA
-"Silvicultrix spodionota","NT",NA
+"Setophaga goldmani","NT",NA
+"Silvicultrix spodionota","LC",NA
 "Sitta saxatilis","LC",NA
-"Somateria mollissima x spectabilis","NT",NA
+"Somateria mollissima x spectabilis","EN",NA
 "Sorella emini","NT",NA
-"Spatula clypeata x Anas platyrhynchos","VU",NA
-"Spatula discors x clypeata","NT",NA
-"Spatula querquedula x clypeata","EN",NA
-"Spermospiza haematina","VU",NA
-"Sphecotheres flaviventris","VU",NA
-"Sphecotheres maxillaris","NT",NA
-"Sphecotheres stalkeri","EN",NA
-"Spheniscus megaramphus","LC",NA
-"Spheniscus urbinai","LC",NA
-"Spinus citrinelloides","VU",NA
-"Steganura paradisea","NT",NA
+"Spatula clypeata x Anas platyrhynchos","LC",NA
+"Spatula discors x clypeata","VU",NA
+"Spatula querquedula x clypeata","CR",NA
+"Spermospiza haematina","CR",NA
+"Sphecotheres flaviventris","EN",NA
+"Sphecotheres maxillaris","LC",NA
+"Sphecotheres stalkeri","LC",NA
+"Spheniscus megaramphus","EN",NA
+"Spheniscus urbinai","EN",NA
+"Spinus citrinelloides","EN",NA
+"Steganura paradisea","CR",NA
 "Stemec suntokum","CR",NA
 "Stiphrornis mabirae","LC",NA
 "Strix mauritanica","LC",NA
 "Strix sartorii","LC",NA
 "Sturnella lilianae","LC",NA
 "Sturnia blythii","LC",NA
-"Sula brandi","LC",NA
+"Sula brandi","EN",NA
 "Sula brewsteri","LC",NA
-"Sula figueroae","LC",NA
-"Sylvietta philippae","NT",NA
+"Sula figueroae","EN",NA
+"Sylvietta philippae","LC",NA
 "Symposiachrus bimaculatus","LC",NA
 "Symposiachrus melanopterus","LC",NA
 "Symposiachrus nigrotectus","LC",NA
-"Syrigma sanctimartini","EN",NA
-"Tachybaptus tricolor","NT",NA
-"Tadorna tadorna x ferruginea","VU",NA
-"Tanysiptera hydrocharis","NT",NA
+"Syrigma sanctimartini","CR",NA
+"Tachybaptus tricolor","VU",NA
+"Tadorna tadorna x ferruginea","EN",NA
+"Tanysiptera hydrocharis","VU",NA
 "Tarsiger albocoeruleus","LC",NA
 "Thalasseus acuflavidus","LC",NA
 "Thalasseus albididorsalis","LC",NA
 "Thambetochen chauliodous","CR",NA
 "Thamnistes rufescens","LC",NA
 "Thamnolaea coronata","LC",NA
-"Thamnophilus cearensis","EN",NA
+"Thamnophilus cearensis","LC",NA
 "Thomasococcyx philohippus","CR",NA
 "Thraupis cyanoptera","LC",NA
 "Threskiornis molucca","LC",NA
-"Tinamus resonans","NT",NA
-"Tityra leucura","EN",NA
+"Tinamus resonans","EN",NA
+"Tityra leucura","NT",NA
 "Tockus kempi","LC",NA
 "Tockus ruahae","LC",NA
 "Tockus rufirostris","LC",NA
-"Todiramphus albicilla","VU",NA
-"Todiramphus colonus","EN",NA
+"Todiramphus albicilla","EN",NA
+"Todiramphus colonus","LC",NA
 "Todiramphus sacer","LC",NA
 "Todiramphus sordidus","LC",NA
 "Todiramphus tristrami","LC",NA
 "Trogon caligatus","LC",NA
 "Trogon ramonianus","LC",NA
-"Trogon strigilatus","EN",NA
-"Turdus atrogularis x eunomusnaumanni","EN",NA
-"Turdus bougainvillei","NT",NA
+"Trogon strigilatus","NT",NA
+"Turdus atrogularis x eunomusnaumanni","CR",NA
+"Turdus bougainvillei","LC",NA
 "Turdus daguae","LC",NA
-"Turdus deningeri","NT",NA
+"Turdus deningeri","LC",NA
 "Turdus erythropleurus","NT",NA
-"Turdus flavirostris","NT",NA
+"Turdus flavirostris","VU",NA
 "Turdus heinrothi","NT",NA
 "Turdus javanicus","LC",NA
-"Turdus kulambangrae","NT",NA
-"Turdus mindorensis","VU",NA
+"Turdus kulambangrae","LC",NA
+"Turdus mindorensis","NT",NA
 "Turdus murinus","LC",NA
 "Turdus nigrorum","LC",NA
 "Turdus papuensis","LC",NA
-"Turdus pritzbueri","NT",NA
+"Turdus pritzbueri","EN",NA
 "Turdus ruficeps","LC",NA
-"Turdus samoensis","NT",NA
-"Turdus schlegelii","NT",NA
+"Turdus samoensis","LC",NA
+"Turdus schlegelii","LC",NA
 "Turdus thomassoni","LC",NA
 "Turdus vanikorensis","LC",NA
-"Turdus xanthopus","EN",NA
-"Turnix worcesteri","NT",NA
+"Turdus xanthopus","NT",NA
+"Turnix worcesteri","EN",NA
 "Tyto deroepstorffi","LC",NA
 "Tyto furcata","LC",NA
 "Tyto javanica","LC",NA
-"Tyto prigoginei","EN",NA
+"Tyto prigoginei","NT",NA
 "Tyto sororcula","LC",NA
 "Upupa africana","LC",NA
 "Urorhipis rufifrons","LC",NA
-"Vireosylva chivi","VU",NA
-"Waimanu manneringi","EN",NA
-"Wilaru prideauxi","EN",NA
-"Xanthomixis tenebrosa","VU",NA
+"Vireosylva chivi","LC",NA
+"Waimanu manneringi","CR",NA
+"Wilaru prideauxi","CR",NA
+"Xanthomixis tenebrosa","NT",NA
 "Xenoperdix obscuratus","VU",NA
 "Xenops mexicanus","LC",NA
 "Yumenornis huangi","CR",NA
 "Yungipicus moluccensis","LC",NA
 "Zimmerius flavidifrons","NT",NA
-"Zimmerius minimus","VU",NA
-"Zonaeginthus castanotis","NT",NA
-"Zoothera imbricata","VU",NA
+"Zimmerius minimus","LC",NA
+"Zonaeginthus castanotis","VU",NA
+"Zoothera imbricata","NT",NA
 "Zoothera neilgherriensis","LC",NA
 "Zosterops montanus","LC",NA
-"Zosterops novae","LC",NA
+"Zosterops novae","NT",NA
 "Zosterops salvadorii","LC",NA

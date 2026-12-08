@@ -1,0 +1,4 @@
+"model","example_species","shared_species","same_category","same_threat","threatened_example_pct","threatened_workflow_pct","rerun_same_category","rerun_same_threat"
+"nn-class",100,88,71.6,83,30.7,43.2,NA,NA
+"nn-reg",100,88,31.8,65.9,38.6,65.9,NA,NA
+"bnn-class",100,88,54.5,72.7,38.6,40.9,NA,NA

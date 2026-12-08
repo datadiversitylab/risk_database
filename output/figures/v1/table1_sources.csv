@@ -1,0 +1,6 @@
+"group","red_list_version","gbif_doi","grid_degrees","assessments","names_unmatched","species_conflicting","cells_raw","cells_clean","training_species","prediction_species","prediction_dd","prediction_unassessed","species_in_files"
+"amphibians","2026-1","10.15468/dl.4w22t9",0.01,8095,10,47,3245042,3104102,6574,1314,535,779,1314
+"reptiles","2026-1","10.15468/dl.rfugnf",0.01,10371,29,66,4813653,4249457,8057,3408,992,2416,3408
+"birds","2026-1","10.15468/dl.pjb7ab",0.1,11185,14,102,41359910,37073603,10307,671,31,640,671
+"mammals","2026-1","10.15468/dl.d5p66f",0.01,6054,29,51,10126748,7539980,4810,2068,572,1496,2068
+"orchids","2026-1","10.15468/dl.wxq43n",0.01,2442,19,21,3414297,3202832,1788,19088,154,18934,19087

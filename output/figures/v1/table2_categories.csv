@@ -1,0 +1,16 @@
+"group","model","species","CR","EN","VU","NT","LC","threatened_pct"
+"amphibians","nn-class",1314,175,392,41,4,702,46.3
+"amphibians","nn-reg",1314,200,369,281,155,309,64.7
+"amphibians","bnn-class",1314,125,565,45,38,541,55.9
+"reptiles","nn-class",3408,0,363,0,0,3045,10.7
+"reptiles","nn-reg",3408,14,117,341,1283,1653,13.8
+"reptiles","bnn-class",3408,315,602,19,7,2465,27.5
+"birds","nn-class",671,1,96,23,48,503,17.9
+"birds","nn-reg",671,117,53,42,90,369,31.6
+"birds","bnn-class",671,155,60,46,57,353,38.9
+"mammals","nn-class",2068,0,396,28,0,1644,20.5
+"mammals","nn-reg",2068,28,265,390,511,874,33
+"mammals","bnn-class",2068,2,505,98,3,1460,29.3
+"orchids","nn-class",19087,1233,8664,1,0,9189,51.9
+"orchids","nn-reg",19087,1794,7287,4641,3749,1616,71.9
+"orchids","bnn-class",19087,587,7427,908,343,9822,46.7

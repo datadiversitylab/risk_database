@@ -1,0 +1,6 @@
+"group","species","same_category_all","same_threat_all","same_threat_nnclass_nnreg","same_threat_nnclass_bnn","same_threat_nnreg_bnn","median_confidence_nnclass","median_confidence_bnn"
+"amphibians",1314,35.2,66.1,76.7,77.9,77.7,0.42,0.98
+"reptiles",3408,43.9,68.3,85.7,75.9,75.1,0.54,1
+"birds",671,41.3,63,73.5,69.7,82.9,0.52,1
+"mammals",2068,41.4,61.3,75.5,75.6,71.6,0.55,1
+"orchids",19087,26.8,61.4,74.3,79.5,68.9,0.47,1

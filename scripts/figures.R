@@ -1,17 +1,17 @@
-# Figures and tables for the data descriptor, built only from the files in output/
+# Figures and tables for the data descriptor, built only from the files in output/releases
 # Run from the repository root: Rscript scripts/figures.R [version]
 # Without a version, the latest release in output/releases/releases.csv is used
 
 args <- commandArgs(trailingOnly = TRUE)
 
 releases_dir <- file.path("output", "releases")
-test_dir <- file.path("output", "test")
 stopifnot(file.exists(file.path(releases_dir, "releases.csv")))
 
 releases <- read.csv(file.path(releases_dir, "releases.csv"))
 version <- if (length(args) > 0) args[1] else tail(releases$version, 1)
 stopifnot(version %in% releases$version)
-release <- releases[releases$version == version, ]
+position <- match(version, releases$version)
+release <- releases[position, ]
 
 release_dir <- file.path(releases_dir, version)
 out_dir <- file.path("output", "figures", version)
@@ -56,10 +56,33 @@ save_figure <- function(name, width, height, draw) {
   dev.off()
 }
 
+# Agreement between two prediction tables on the species they share
+compare <- function(a, b) {
+  shared <- intersect(a$species, b$species)
+  x <- a$predicted_status[match(shared, a$species)]
+  y <- b$predicted_status[match(shared, b$species)]
+  list(
+    shared = length(shared),
+    category = pct(x == y),
+    threat = pct((x %in% threatened) == (y %in% threatened)),
+    threatened_a = pct(x %in% threatened),
+    threatened_b = pct(y %in% threatened),
+    table = table(factor(x, levels = categories), factor(y, levels = categories))
+  )
+}
+
 # Predictions for every public group and model
 predictions <- lapply(setNames(public, public), function(g) {
   lapply(setNames(models, models), function(m) read_predictions(release_dir, g, m))
 })
+
+# Previous release with identical input, used to measure how much predictions change when the models are trained again
+previous <- if (position > 1) releases[position - 1, ] else NULL
+previous_dir <- if (is.null(previous)) NA else file.path(releases_dir, previous$version)
+same_input <- !is.null(previous) && identical(read.csv(file.path(previous_dir, "manifest.csv")), read.csv(file.path(release_dir, "manifest.csv")))
+
+# The BNN is only compared when both releases used the same number of generations
+rerun_models <- if (same_input) models[models != "bnn-class" | previous$max_epochs_bnn == release$max_epochs_bnn] else character(0)
 
 # Table 1, input data per group from sources.csv
 sources <- lapply(setNames(public, public), read_sources)
@@ -93,8 +116,8 @@ table2 <- do.call(rbind, lapply(public, function(g) {
 }))
 write.csv(table2, file.path(out_dir, "table2_categories.csv"), row.names = FALSE)
 
-# Table 3, agreement among the three models within each group
-table3 <- do.call(rbind, lapply(public, function(g) {
+# Agreement among the three models within each group
+agreement <- do.call(rbind, lapply(public, function(g) {
   p <- predictions[[g]]
   species <- p[["nn-class"]]$species
   status <- sapply(models, function(m) p[[m]]$predicted_status[match(species, p[[m]]$species)])
@@ -113,39 +136,37 @@ table3 <- do.call(rbind, lapply(public, function(g) {
     median_confidence_bnn = round(median(p[["bnn-class"]]$confidence), 2)
   )
 }))
-write.csv(table3, file.path(out_dir, "table3_agreement.csv"), row.names = FALSE)
+write.csv(agreement, file.path(out_dir, "table2_agreement.csv"), row.names = FALSE)
 
-# Validation, workflow orchids (orchids) against the IUCNN example orchids (orchids_IUCNN) in the same release
-# A second run on the example data in output/test, when present, gives the agreement expected from training noise alone
-has_rerun <- all(file.exists(file.path(test_dir, "orchids_IUCNN", paste0("predictions_", models, ".csv"))))
-
-compare <- function(a, b) {
-  shared <- intersect(a$species, b$species)
-  x <- a$predicted_status[match(shared, a$species)]
-  y <- b$predicted_status[match(shared, b$species)]
-  list(
-    shared = length(shared),
-    category = pct(x == y),
-    threat = pct((x %in% threatened) == (y %in% threatened)),
-    threatened_a = pct(x %in% threatened),
-    threatened_b = pct(y %in% threatened),
-    table = table(factor(x, levels = categories), factor(y, levels = categories))
-  )
+# Table 3, accuracy written by the pipeline for each group and model
+accuracy_file <- file.path(release_dir, "model_accuracy.csv")
+if (file.exists(accuracy_file)) {
+  accuracy <- read.csv(accuracy_file)
+  accuracy[, -(1:2)] <- round(accuracy[, -(1:2)], 3)
+  write.csv(accuracy, file.path(out_dir, "table3_accuracy.csv"), row.names = FALSE)
 }
 
+# Table 4, the same groups trained again on identical input in the previous release
+if (length(rerun_models) > 0) {
+  table4 <- do.call(rbind, lapply(c(public, "orchids_IUCNN"), function(g) {
+    do.call(rbind, lapply(rerun_models, function(m) {
+      v <- compare(read_predictions(previous_dir, g, m), read_predictions(release_dir, g, m))
+      data.frame(group = g, model = m, species = v$shared, same_category = v$category, same_threat = v$threat)
+    }))
+  }))
+  write.csv(table4, file.path(out_dir, "table4_repeated_training.csv"), row.names = FALSE)
+}
+
+# Table 5, workflow orchids (orchids) against the IUCNN example orchids (orchids_IUCNN) in the same release
 validation <- lapply(setNames(models, models), function(m) {
   example <- read_predictions(release_dir, "orchids_IUCNN", m)
   workflow <- read_predictions(release_dir, "orchids", m)
   out <- list(example = example, workflow = workflow, against = compare(example, workflow))
-  if (has_rerun) {
-    rerun <- read_predictions(test_dir, "orchids_IUCNN", m)
-    stopifnot(setequal(rerun$species, example$species))
-    out$rerun <- compare(example, rerun)
-  }
+  if (m %in% rerun_models) out$rerun <- compare(read_predictions(previous_dir, "orchids_IUCNN", m), example)
   out
 })
 
-table4 <- do.call(rbind, lapply(models, function(m) {
+table5 <- do.call(rbind, lapply(models, function(m) {
   v <- validation[[m]]
   data.frame(
     model = m,
@@ -155,11 +176,11 @@ table4 <- do.call(rbind, lapply(models, function(m) {
     same_threat = v$against$threat,
     threatened_example_pct = v$against$threatened_a,
     threatened_workflow_pct = v$against$threatened_b,
-    rerun_same_category = if (has_rerun) v$rerun$category else NA,
-    rerun_same_threat = if (has_rerun) v$rerun$threat else NA
+    rerun_same_category = if (is.null(v$rerun)) NA else v$rerun$category,
+    rerun_same_threat = if (is.null(v$rerun)) NA else v$rerun$threat
   )
 }))
-write.csv(table4, file.path(out_dir, "table4_orchid_validation.csv"), row.names = FALSE)
+write.csv(table5, file.path(out_dir, "table5_orchid_validation.csv"), row.names = FALSE)
 
 # Cross tabulations in long form, example in rows and workflow in columns
 crosstabs <- do.call(rbind, lapply(models, function(m) {
@@ -180,21 +201,14 @@ if (file.exists(labels_file)) {
 }
 write.csv(missing, file.path(out_dir, "orchid_missing_species.csv"), row.names = FALSE)
 
-# BNN test accuracy written by IUCNN, when the model folders are present
-accuracy_files <- list.files(c(release_dir, test_dir), pattern = "_accuracy\\.txt$", recursive = TRUE, full.names = TRUE)
-bnn_accuracy <- data.frame(
-  file = accuracy_files,
-  accuracy = vapply(accuracy_files, function(f) as.numeric(sub("^Mean accuracy: ([0-9.]+).*$", "\\1", readLines(f, n = 1, warn = FALSE))), numeric(1)),
-  row.names = NULL
-)
-write.csv(bnn_accuracy, file.path(out_dir, "bnn_accuracy.csv"), row.names = FALSE)
-
 # Values quoted in the text, so the manuscript can be checked against each release
 numbers <- c(
   version = version,
   release_date = release$date,
   iucnn_version = release$iucnn_version,
   bnn_generations = release$max_epochs_bnn,
+  previous_version = if (is.null(previous)) NA else previous$version,
+  previous_same_input = same_input,
   red_list_version = paste(unique(table1$red_list_version), collapse = "; "),
   groups = length(public),
   assessments = sum(table1$assessments),
@@ -205,7 +219,6 @@ numbers <- c(
   prediction_unassessed = sum(table1$prediction_unassessed),
   cells_raw = sum(table1$cells_raw),
   cells_clean = sum(table1$cells_clean),
-  rerun_available = has_rerun,
   orchid_example_species = length(example_species),
   orchid_shared_species = validation[["nn-class"]]$against$shared,
   orchid_missing_species = nrow(missing)
@@ -319,18 +332,19 @@ draw_validation <- function() {
     }
   }
   rows <- c("Workflow vs example, category", "Workflow vs example, threatened or not")
-  values <- rbind(table4$same_category, table4$same_threat)
+  values <- rbind(table5$same_category, table5$same_threat)
   fills <- c(accent, light)
-  if (has_rerun) {
-    rows <- c(rows, "Repeated run, category", "Repeated run, threatened or not")
-    values <- rbind(values, table4$rerun_same_category, table4$rerun_same_threat)
+  if (length(rerun_models) > 0) {
+    rows <- c(rows, "Repeated training, category", "Repeated training, threatened or not")
+    values <- rbind(values, table5$rerun_same_category, table5$rerun_same_threat)
     fills <- c(fills, "grey35", "grey75")
   }
   dimnames(values) <- list(rows, models)
   par(mar = c(3, 4.5, 1, 1))
   mids <- barplot(values, beside = TRUE, col = fills, border = NA, ylim = c(0, 130), ylab = "Species in agreement (%)", axes = FALSE)
   axis(2, at = seq(0, 100, 25), las = 1)
-  text(mids, values + 5, round(values), cex = 0.8)
+  shown <- !is.na(values)
+  text(mids[shown], values[shown] + 5, round(values[shown]), cex = 0.8)
   legend("top", legend = rows, fill = fills, border = NA, bty = "n", ncol = 2, cex = 0.85)
 }
 save_figure("figure5_orchid_validation", 7.5, 6, draw_validation)

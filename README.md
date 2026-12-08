@@ -83,3 +83,6 @@ Releases go to `output/releases/v1`, `v2`, and so on. A new release is only crea
 `index.html` is a static page served with GitHub Pages (Settings > Pages > Deploy from a branch > `main`, `/ (root)`). It reads the release files directly, so there is nothing to build. Pushing a new release updates the site. The empty `.nojekyll` file tells GitHub to serve the files as they are.
 
 The landing page shows the latest release for all three models and where the data for each group came from. Each species has its own view with every model and release, linked as `.../#Genus%20species`, plus links to the IUCN Red List and GBIF. To preview it locally, run `python3 -m http.server` in the repository root and open `http://localhost:8000`.
+
+# Licensing
+Code in this repository is released under the MIT License. Predictions in `output/releases` are released under CC BY 4.0.

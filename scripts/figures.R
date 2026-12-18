@@ -227,36 +227,328 @@ write.csv(data.frame(item = names(numbers), value = unname(numbers)), file.path(
 
 # Figure 1, workflow from the two data sources to a release
 draw_workflow <- function() {
-  par(mar = c(0, 0, 0, 0))
-  plot.new()
-  plot.window(xlim = c(0, 10), ylim = c(0, 10))
-  node <- function(x, y, label, w = 4.4, h = 1.1, fill = "white") {
-    rect(x - w / 2, y - h / 2, x + w / 2, y + h / 2, col = fill, border = "grey30")
-    text(x, y, label, cex = 0.72)
+  
+  grid::grid.newpage()
+  
+  # Canvas dimensions
+  W <- 660
+  H <- 750
+  
+  # Color palette
+  colors <- list(
+    header = "#E9EFED",
+    source = "#F8FAF9",
+    training = "#E8F0FA",
+    prediction = "#FFF4DF",
+    release = "#E2EEE8",
+    border = "#86A59A",
+    training_border = "#7695BC",
+    prediction_border = "#C8A15B",
+    title = "#203C35",
+    text = "#465B56",
+    arrow = "#64748B"
+  )
+  
+  # Coordinate conversion
+  X <- function(x) grid::unit(x / W, "npc")
+  Y <- function(y) grid::unit(1 - y / H, "npc")
+  
+  # Rounded rectangle
+  box <- function(x, y, w, h,
+                  fill = colors$source,
+                  border = colors$border,
+                  radius = 4) {
+    
+    grid::grid.roundrect(
+      x = X(x + w / 2),
+      y = Y(y + h / 2),
+      width = grid::unit(w / W, "npc"),
+      height = grid::unit(h / H, "npc"),
+      r = grid::unit(radius, "pt"),
+      gp = grid::gpar(
+        fill = fill,
+        col = border,
+        lwd = 1
+      )
+    )
   }
-  link <- function(x0, y0, x1, y1) arrows(x0, y0, x1, y1, length = 0.07, col = "grey30")
-
-  node(2.5, 9.2, paste0("IUCN Red List ", table1$red_list_version[1], "\nlatest global assessments"))
-  node(7.5, 9.2, "GBIF occurrences, one download per group\none record per species and grid cell")
-  node(5, 7.5, "Names matched to the Catalogue of Life (COL XR)\nexact matches only, coordinates cleaned", w = 7)
-  node(2.5, 5.8, paste0("Training: ", comma(sum(table1$training_species)), " species\nassessed LC to CR"))
-  node(7.5, 5.8, paste0("Prediction: ", comma(sum(table1$prediction_species)), " species\nData Deficient or not assessed"))
-  node(5, 4.1, "IUCNN features\ngeography, biomes, climate, human footprint", w = 7)
-  node(5, 2.6, "Three IUCNN models\nnn-class, nn-reg, bnn-class", w = 7)
-  node(2.5, 0.9, paste0("Release ", version, "\npredictions, sources, checksums"), fill = "#eef4f2")
-  node(7.5, 0.9, "Website\nsearch, species pages, downloads", fill = "#eef4f2")
-
-  link(2.5, 8.65, 4.0, 8.05)
-  link(7.5, 8.65, 6.0, 8.05)
-  link(4.0, 6.95, 2.5, 6.35)
-  link(6.0, 6.95, 7.5, 6.35)
-  link(2.5, 5.25, 4.0, 4.65)
-  link(7.5, 5.25, 6.0, 4.65)
-  link(5, 3.55, 5, 3.15)
-  link(4.0, 2.05, 2.5, 1.45)
-  link(4.7, 0.9, 5.3, 0.9)
+  
+  # Text
+  label <- function(x, y, text,
+                    size = 10,
+                    bold = FALSE,
+                    color = colors$title,
+                    just = "centre") {
+    
+    grid::grid.text(
+      text,
+      x = X(x),
+      y = Y(y),
+      just = just,
+      gp = grid::gpar(
+        fontsize = size,
+        fontfamily = "sans",
+        fontface = if (bold) "bold" else "plain",
+        col = color
+      )
+    )
+  }
+  
+  # Section headers
+  section <- function(y, title) {
+    
+    box(
+      12, y, 636, 26,
+      fill = colors$header,
+      border = NA,
+      radius = 2
+    )
+    
+    label(
+      25, y + 13,
+      title,
+      size = 10,
+      bold = TRUE,
+      just = "left"
+    )
+  }
+  
+  # Orthogonal connections
+  link <- function(x, y, arrow = TRUE) {
+    
+    grid::grid.polyline(
+      x = X(x),
+      y = Y(y),
+      arrow = if (arrow) {
+        grid::arrow(
+          length = grid::unit(6, "pt"),
+          type = "closed"
+        )
+      } else {
+        NULL
+      },
+      gp = grid::gpar(
+        col = colors$arrow,
+        fill = colors$arrow,
+        lwd = 1.3
+      )
+    )
+  }
+  
+  # White background
+  grid::grid.rect(
+    gp = grid::gpar(fill = "white", col = NA)
+  )
+  
+  # Connections between stages
+  link(c(177, 177, 330), c(101, 113, 113), FALSE)
+  link(c(483, 483, 330), c(101, 113, 113), FALSE)
+  link(c(330, 330), c(113, 164))
+  
+  link(c(330, 330), c(213, 228), FALSE)
+  link(c(330, 177, 177), c(228, 228, 244))
+  link(c(330, 483, 483), c(228, 228, 244))
+  
+  link(c(177, 177), c(302, 349))
+  link(c(483, 483), c(302, 349))
+  
+  link(c(177, 177), c(409, 464))
+  link(c(483, 483), c(409, 528))
+  
+  link(c(177, 177), c(516, 528))
+  link(c(330, 330), c(589, 642))
+  
+  # A. DATA ACQUISITION
+  section(12, "A.   DATA ACQUISITION")
+  
+  box(42, 47, 270, 54)
+  
+  label(
+    177, 65,
+    "IUCN Red List",
+    size = 12, bold = TRUE
+  )
+  
+  label(
+    177, 84,
+    paste0(
+      "Global assessments | ",
+      table1$red_list_version[1]
+    ),
+    size = 9,
+    color = colors$text
+  )
+  
+  box(348, 47, 270, 54)
+  
+  label(
+    483, 65,
+    "GBIF",
+    size = 12, bold = TRUE
+  )
+  
+  label(
+    483, 84,
+    "Species occurrence records",
+    size = 9,
+    color = colors$text
+  )
+  
+  # B. DATA PREPROCESSING
+  section(130, "B.   DATA PREPROCESSING")
+  
+  box(110, 164, 440, 49)
+  
+  label(
+    330, 180,
+    "Taxonomic matching & data cleaning",
+    size = 11, bold = TRUE
+  )
+  
+  label(
+    330, 199,
+    "COL XR | CoordinateCleaner | Spatial aggregation",
+    size = 9,
+    color = colors$text
+  )
+  
+  # Training dataset
+  box(
+    42, 244, 270, 58,
+    fill = colors$training,
+    border = colors$training_border
+  )
+  
+  label(
+    177, 262,
+    "Training species",
+    size = 11, bold = TRUE
+  )
+  
+  label(
+    177, 283,
+    paste0(
+      comma(sum(table1$training_species)),
+      " | Assessed (LC to CR)"
+    ),
+    size = 9,
+    color = colors$text
+  )
+  
+  # Prediction dataset
+  box(
+    348, 244, 270, 58,
+    fill = colors$prediction,
+    border = colors$prediction_border
+  )
+  
+  label(
+    483, 262,
+    "Prediction species",
+    size = 11, bold = TRUE
+  )
+  
+  label(
+    483, 283,
+    paste0(
+      comma(sum(table1$prediction_species)),
+      " | DD and unassessed"
+    ),
+    size = 9,
+    color = colors$text
+  )
+  
+  # C. FEATURE EXTRACTION
+  section(316, "C.   FEATURE EXTRACTION")
+  
+  box(42, 349, 576, 60)
+  
+  label(
+    330, 366,
+    "IUCNN feature extraction",
+    size = 11, bold = TRUE
+  )
+  
+  label(
+    330, 385,
+    "Geography | Biomes | Climate | Human footprint",
+    size = 9,
+    color = colors$text
+  )
+  
+  label(
+    330, 399,
+    "Features prepared separately for each dataset",
+    size = 8,
+    color = colors$text
+  )
+  
+  # D. MODEL TRAINING AND PREDICTION
+  section(428, "D.   MODEL TRAINING AND PREDICTION")
+  
+  box(42, 464, 270, 52)
+  
+  label(
+    177, 482,
+    "Model training & evaluation",
+    size = 11, bold = TRUE
+  )
+  
+  label(
+    177, 501,
+    "nn-class | nn-reg | bnn-class",
+    size = 9,
+    color = colors$text
+  )
+  
+  box(42, 528, 576, 61)
+  
+  label(
+    330, 548,
+    "Extinction risk prediction",
+    size = 11, bold = TRUE
+  )
+  
+  label(
+    330, 569,
+    paste0(
+      comma(sum(table1$species_in_files)),
+      " species | Predicted categories and confidence"
+    ),
+    size = 9,
+    color = colors$text
+  )
+  
+  # E. DATABASE RELEASE
+  section(610, "E.   DATABASE RELEASE")
+  
+  box(
+    42, 642, 576, 88,
+    fill = colors$release
+  )
+  
+  label(
+    330, 660,
+    paste0("Versioned database release (", version, ")"),
+    size = 11, bold = TRUE
+  )
+  
+  label(
+    330, 681,
+    "Predictions | Accuracy | Provenance",
+    size = 9,
+    color = colors$text
+  )
+  
+  label(
+    330, 709,
+    "GitHub repository, Zenodo & public website",
+    size = 11,
+    bold = TRUE
+  )
 }
-save_figure("figure1_workflow", 6.5, 6, draw_workflow)
+
+save_figure("figure1_workflow", 7, 7.95, draw_workflow)
 
 # Figure 2, input species per group on a log scale
 draw_inputs <- function() {

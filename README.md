@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/github/1353879753.svg)](https://doi.org/10.5281/zenodo.25498216)
+
 # IUCNN risk database
 
 ## Structure

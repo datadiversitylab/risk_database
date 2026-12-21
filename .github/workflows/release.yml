@@ -1,0 +1,79 @@
+name: Release
+
+# Runs when a new version is added to releases.csv, or by hand from the Actions tab
+on:
+  push:
+    branches: [main]
+    paths: [output/releases/releases.csv]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v6
+
+      # The last row of releases.csv is the latest version
+      - name: Read the latest version
+        run: |
+          IFS=, read -r version number date epochs iucnn groups < <(tail -n 1 output/releases/releases.csv | tr -d '"')
+          {
+            echo "version=$version"
+            echo "date=$date"
+            echo "epochs=$epochs"
+            echo "iucnn=$iucnn"
+            echo "groups=${groups//;/, }"
+          } >> "$GITHUB_ENV"
+
+      - name: Check that the version is complete
+        run: |
+          cd "output/releases/$version"
+          test -s manifest.csv
+          test -s session_info.txt
+          for group in $(tail -n +2 groups.csv | tr -d '"' | cut -d, -f1); do
+            for model in nn-class nn-reg bnn-class; do
+              test -s "$group/predictions_$model.csv" || { echo "Missing $group/predictions_$model.csv"; exit 1; }
+            done
+          done
+
+      # Zenodo uses these notes as the description of the record
+      - name: Write the release notes
+        run: |
+          {
+            echo "Predicted extinction risk for species without an IUCN Red List assessment, version $version ($date)."
+            echo
+            echo "Predictions are in \`output/releases/$version\`. They were made with IUCNN $iucnn and $epochs epochs for the BNN. Groups trained in this version: $groups."
+            echo
+            echo "Occurrence records come from these GBIF downloads:"
+            echo
+            for file in output/releases/"$version"/*/sources.csv; do
+              doi=$(grep '^"gbif_doi"' "$file" | cut -d, -f2 | tr -d '"')
+              echo "- $(basename "$(dirname "$file")"): https://doi.org/$doi"
+            done
+            echo
+            echo "Predictions are released under CC BY 4.0. The code is in the repository at commit https://github.com/$GITHUB_REPOSITORY/tree/$GITHUB_SHA."
+          } > notes.md
+          cat notes.md >> "$GITHUB_STEP_SUMMARY"
+
+      # Zenodo archives everything under the tag, so the tag holds only this version and the Zenodo metadata
+      # The release stays as a draft until someone in the lab publishes it, and only then does Zenodo archive it
+      - name: Create the draft release
+        run: |
+          if gh release view "$version" > /dev/null 2>&1; then
+            echo "$version already has a release"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q --orphan "release-$version"
+          git rm -rq --cached .
+          git add .zenodo.json "output/releases/$version" ':!*.pkl'
+          git commit -q -m "Release $version from $GITHUB_SHA"
+          git tag "$version"
+          git push origin "refs/tags/$version"
+          gh release create "$version" --draft --verify-tag --title "IUCNN risk database $version" --notes-file notes.md

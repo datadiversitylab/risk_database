@@ -1,0 +1,12 @@
+{
+  "title": "IUCNN risk database",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "creators": [
+    { "name": "Dias, Julia de Oliveira" },
+    { "name": "Román Palacios, Cristian" }
+  ],
+  "keywords": ["extinction risk", "IUCN Red List", "IUCNN", "GBIF", "conservation"]
+}
